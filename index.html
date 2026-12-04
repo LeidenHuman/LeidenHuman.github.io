@@ -2,17 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.25">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>Leiden HumAN</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -34,16 +40,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-fc13e24cd7a4aef3b06b188de6bbe619.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<script src="site_libs/quarto-contrib/iconify-2.1.0/iconify-icon.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-3b9ac7609eb831fa6f16385e8ffca0c9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -74,35 +79,29 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-latest-pub .list');
+    const listingTargetEl = window.document.querySelector('#listing-latest .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-image','listing-title','listing-subtitle',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-date','listing-title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
+      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-latest-pub'] = new List('listing-latest-pub', options);
+    window['quarto-listings']['listing-latest'] = new List('listing-latest', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -133,11 +132,11 @@ window.Quarto = {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
@@ -145,11 +144,16 @@ window.Quarto = {
     <img src="././img/logo.png" alt="" class="navbar-logo dark-content">
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.universiteitleiden.nl/en/humanities"> 
+<span class="menu-text">Universiteit Leiden, Faculty of Humanities</span></a>
+  </li>  
+</ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="./news.html"> 
@@ -160,8 +164,8 @@ window.Quarto = {
 <span class="menu-text">People</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./publications.html"> 
-<span class="menu-text">Publications</span></a>
+    <a class="nav-link" href="./projects.html"> 
+<span class="menu-text">Projects</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./contact.html"> 
@@ -171,77 +175,186 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content page-columns page-full column-body" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
 
-<div class="lead">
-<p>Leiden Humanities AI and NLP group, Leiden HumAN, is a research group at Leiden University Faculty of Humanities working at the intersection of AI and the Humanities. We focus on development and application of NLP and deep learning methods in diverse areas of the Humanities, including Linguistics, History, East-Asian studies and Anthropology. Our goal is to bring together traditional and state-of-the-art computational methods and foster innovative research in the Humanities. At the same time our research objective is to increase the role of the Humanities in the development of Human AI.</p>
-<p>We strongly advocate for a mixed-methods approach that combines the strengths of both quantitative computational techniques and qualitative humanistic research. By combining statistical modeling, machine learning, and close reading or interpretive analysis, we aim to address complex research questions with greater depth and context-aware manner. This integrative methodology not only enhances the analytical depth of Humanities research but also ensures that AI systems are developed with cultural sensitivity, historical awareness, and human-centered values.</p>
+<div class="hl-hero column-screen">
+<div class="hl-wrap">
+<p class="hl-title" role="heading" aria-level="1">Computational methods for questions in the Humanities</p>
+<div class="hl-lead">
+<p>Leiden HumAN is a computational humanities research group at Leiden University’s Faculty of Humanities. We use digital methods and AI, from natural language processing to computer vision, to explore questions in Linguistics, Ethnography, History, and Area Studies. Our research combines deep expertise in the Humanities with computational approaches.</p>
 </div>
-<div class="start-icons quarto-layout-panel" data-layout-ncol="4">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 25.0%;justify-content: flex-start;">
-<p><a href="your-quarto-page-url"><iconify-icon role="img" inline="" icon="material-symbols:graph-3" aria-label="Icon graph-3 from material-symbols Iconify.design set." title="Icon graph-3 from material-symbols Iconify.design set." width="80px"></iconify-icon> <strong>Dialectometry</strong></a></p>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 25.0%;justify-content: flex-start;">
-<p><a href="./areas/cv.html"><iconify-icon role="img" inline="" icon="tabler:camera-ai" aria-label="Icon camera-ai from tabler Iconify.design set." title="Icon camera-ai from tabler Iconify.design set." width="80px"></iconify-icon> <strong>Computer Vision</strong></a></p>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 25.0%;justify-content: flex-start;">
-<p><a href="your-quarto-page-url"><iconify-icon role="img" inline="" icon="hugeicons:ai-brain-02" aria-label="Icon ai-brain-02 from hugeicons Iconify.design set." title="Icon ai-brain-02 from hugeicons Iconify.design set." width="80px"></iconify-icon> <strong>Natural Language Processing</strong></a></p>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 25.0%;justify-content: flex-start;">
-<p><a href="your-quarto-page-url"><iconify-icon role="img" inline="" icon="mdi:repost" aria-label="Icon repost from mdi Iconify.design set." title="Icon repost from mdi Iconify.design set." width="80px"></iconify-icon> <strong>Computational Social Sciences</strong></a></p>
+<div class="hl-actions">
+<p><a href="./projects.html" class="btn hl-btn-solid">Our projects</a> <a href="./people.html" class="btn hl-btn-ghost">Meet the team</a></p>
 </div>
 </div>
 </div>
-<section id="latest" class="level3">
-<h3 class="anchored" data-anchor-id="latest">Latest</h3>
-<div class="{latest-pub}">
-
+<div class="hl-section column-screen">
+<section id="research-areas" class="level2 hl-wrap">
+<h2 class="anchored" data-anchor-id="research-areas">Research areas</h2>
+<div class="hl-areas">
+<div class="hl-area area-dialect">
+<div class="hl-tile">
+<p><img src="img/dialects.jpg" class="img-fluid" alt="Dialect typicality map of West Flemish "></p>
 </div>
-
-
-
+<section id="dialectometry" class="level3">
+<h3 class="anchored" data-anchor-id="dialectometry"><a href="./areas/dialectometry.html">Dialectometry</a></h3>
+<p>Measuring how dialects differ and change, including tone in lesser-studied languages such as Yue.</p>
 </section>
-
-<div class="quarto-listing quarto-listing-container-grid" id="listing-latest-pub">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="ZGlhbGVjdG9tZXRyeSUyQ2RhdGFzZXQ=" data-listing-date-sort="1734480000000" data-listing-file-modified-sort="1759250095784" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="203">
-<a href="./publications/articles/sung_prokic2024b.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-center">
-<p class="card-img-top"><img src="img/dialect_tonometry.jpeg" style="height: 100px;"  class="thumbnail-image card-img"/></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Exploring Tonal Variation Using Dialect Tonometry
-</h5>
 </div>
-</div></a>
+<div class="hl-area area-ethno">
+<div class="hl-tile hl-tile-pattern">
+<p><img src="img/sahel.jpg" class="img-fluid" alt="Sahel"></p>
 </div>
-<div class="g-col-1" data-index="1" data-categories="ZGlhbGVjdG9tZXRyeSUyQ2RhdGFzZXQ=" data-listing-date-sort="1711065600000" data-listing-file-modified-sort="1759250095784" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="206">
-<a href="./publications/articles/sung_prokic_chen2024.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-center">
-<p class="card-img-top"><img src="img/cover2.png" style="height: 100px;"  class="thumbnail-image card-img"/></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-A New Dataset for Tonal and Segmental Dialectometry from the Yue- and Pinghua-Speaking Area
-</h5>
+<section id="computational-ethnography" class="level3">
+<h3 class="anchored" data-anchor-id="computational-ethnography"><a href="./areas/computational-ethnography.html">Computational Ethnography</a></h3>
+<p>Ethnographic and computational methods in constant conversation, to study social media, networks and communities.</p>
+</section>
 </div>
-</div></a>
+<div class="hl-area area-nlp">
+<div class="hl-tile">
+<p><img src="img/network.png" class="img-fluid" alt="Network visualisation"></p>
+</div>
+<section id="natural-language-processing" class="level3">
+<h3 class="anchored" data-anchor-id="natural-language-processing"><a href="./areas/nlp.html">Natural Language Processing</a></h3>
+<p>Language models and text analysis for historical, multilingual and low-resource sources.</p>
+</section>
+</div>
+<div class="hl-area area-cv">
+<div class="hl-tile">
+<p><img src="img/tile-cv.jpg" class="img-fluid" alt="Detail of a colonial Korean newspaper advertisement for shoes"></p>
+</div>
+<section id="computer-vision" class="level3">
+<h3 class="anchored" data-anchor-id="computer-vision"><a href="./areas/cv.html">Computer Vision</a></h3>
+<p>Distant viewing of historical images, from colonial Korean print shops to advertisements.</p>
+</section>
+</div>
+</div>
+</section>
+</div>
+<div class="hl-band column-screen">
+<section id="our-approach" class="level2 hl-wrap hl-approach">
+<h2 class="anchored" data-anchor-id="our-approach">Our approach</h2>
+<div class="hl-approach-text">
+<p>We combine quantitative computational techniques with qualitative humanistic research. Statistical modelling and machine learning go hand in hand with close reading and interpretation, so that complex research questions can be answered with more depth and more attention to context.</p>
+<p>We find it essential that domain expertise guides every step, from choosing the sources and framing the question to interpreting what the models find. That way, the results stay grounded in historical, linguistic and cultural context.</p>
+</div>
+</section>
+</div>
+<div class="hl-section column-screen">
+<section id="latest" class="level2 hl-wrap">
+<h2 class="anchored" data-anchor-id="latest">Latest</h2>
+<div id="listing-latest" class="quarto-listing quarto-listing-container-default">
+<div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-categories="TmV3cyUyQ0V2ZW50" data-listing-date-sort="1795478400000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="190">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2026-11-22-Luca.html" class="no-external-icon">Film screening: Errands For Love (Rawaha lil-mahabba)</a>
+</h3>
+</div>
+<div class="metadata">
+<a href="./posts/2026-11-22-Luca.html" class="no-external-icon">
+<div class="listing-date">
+24 November 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-categories="TmV3cyUyQ1dvcmtzaG9w" data-listing-date-sort="1790208000000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="89">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2026-09-21-Luca.html" class="no-external-icon">Luca Bruls at the STIAS workshop on Digital Humanities and AI in African Studies</a>
+</h3>
+</div>
+<div class="metadata">
+<a href="./posts/2026-09-21-Luca.html" class="no-external-icon">
+<div class="listing-date">
+24 September 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="2" data-categories="TmV3cyUyQ1BoRA==" data-listing-date-sort="1770940800000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="125">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2026-02-13-Matthew-PHD.html" class="no-external-icon">Matthew Sung successfully defends his PhD</a>
+</h3>
+</div>
+<div class="metadata">
+<a href="./posts/2026-02-13-Matthew-PHD.html" class="no-external-icon">
+<div class="listing-date">
+13 February 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="3" data-categories="TmV3cyUyQ1BoRA==" data-listing-date-sort="1762819200000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="56">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2025-11-11-RUBEN-PHD.html" class="no-external-icon">Ruben Ros successfully defended his PhD</a>
+</h3>
+</div>
+<div class="metadata">
+<a href="./posts/2025-11-11-RUBEN-PHD.html" class="no-external-icon">
+<div class="listing-date">
+11 November 2025
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="4" data-categories="TmV3cw==" data-listing-date-sort="1723680000000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="150">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2024-08-15-JUSTIN-PHD.html" class="no-external-icon">Congratulations Justin!</a>
+</h3>
+</div>
+<div class="metadata">
+<a href="./posts/2024-08-15-JUSTIN-PHD.html" class="no-external-icon">
+<div class="listing-date">
+15 August 2024
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="5" data-categories="VmFjYW5jeQ==" data-listing-date-sort="1723075200000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="319">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2024-08-08-RA-SAHEL.html" class="no-external-icon">Research Assistantship for Digital Warfare in the Sahel</a>
+</h3>
+</div>
+<div class="metadata">
+<a href="./posts/2024-08-08-RA-SAHEL.html" class="no-external-icon">
+<div class="listing-date">
+8 August 2024
+</div>
+</a>
+</div>
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</div>
+<div class="hl-more">
+<p><a href="./news.html">All news</a></p>
+</div>
+</section>
+</div>
+
+
+
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -320,7 +433,8 @@ A New Dataset for Tonal and Segmental Dialectometry from the Yue- and Pinghua-Sp
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -329,8 +443,69 @@ A New Dataset for Tonal and Segmental Dialectometry from the Yue- and Pinghua-Sp
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -344,6 +519,7 @@ A New Dataset for Tonal and Segmental Dialectometry from the Yue- and Pinghua-Sp
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -506,44 +682,54 @@ A New Dataset for Tonal and Segmental Dialectometry from the Yue- and Pinghua-Sp
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -642,17 +828,32 @@ A New Dataset for Tonal and Segmental Dialectometry from the Yue- and Pinghua-Sp
     }
   });
   </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
+<p>© 2025 Leiden HumAN, Faculty of Humanities, Leiden University</p>
+</div>   
     <div class="nav-footer-center">
-<p>Copyright 2025 © Leiden HumAN</p>
-</div>
-    <div class="nav-footer-right">
       &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="./contact.html">
+<p>Contact</p>
+</a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/LeidenHuman/LeidenHuman.github.io">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
     </div>
   </div>
 </footer>

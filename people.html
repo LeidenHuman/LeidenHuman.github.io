@@ -2,17 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.25">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>People | Leiden HumAN</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -34,15 +40,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-fc13e24cd7a4aef3b06b188de6bbe619.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-3b9ac7609eb831fa6f16385e8ffca0c9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -73,7 +79,7 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-research-staff .list');
+    const listingTargetEl = window.document.querySelector('#listing-people .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
@@ -86,74 +92,12 @@ ul.task-list li input[type="checkbox"] {
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-research-staff'] = new List('listing-research-staff', options);
+    window['quarto-listings']['listing-people'] = new List('listing-people', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-affiliated .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-image','listing-title','listing-subtitle',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
-      searchColumns: ["listing-title","listing-author","listing-image","listing-description"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-affiliated'] = new List('listing-affiliated', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-research-assistants .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-image','listing-title','listing-subtitle','listing-started',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
-      searchColumns: [],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-research-assistants'] = new List('listing-research-assistants', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
@@ -164,9 +108,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-subtitle','listing-started','listing-ended',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-title-sort'] }],
+      valueNames: ['listing-title','listing-subtitle','listing-started','listing-ended',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-title-sort'] }],
       
-      searchColumns: ["listing-title","listing-subtitle","listing-started","listing-ended"],
+      searchColumns: ["listing-title","listing-author"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -176,16 +120,10 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -216,11 +154,11 @@ window.Quarto = {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
@@ -228,11 +166,16 @@ window.Quarto = {
     <img src="././img/logo.png" alt="" class="navbar-logo dark-content">
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.universiteitleiden.nl/en/humanities"> 
+<span class="menu-text">Universiteit Leiden, Faculty of Humanities</span></a>
+  </li>  
+</ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="./news.html"> 
@@ -243,8 +186,8 @@ window.Quarto = {
 <span class="menu-text">People</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./publications.html"> 
-<span class="menu-text">Publications</span></a>
+    <a class="nav-link" href="./projects.html"> 
+<span class="menu-text">Projects</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./contact.html"> 
@@ -254,6 +197,7 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -263,20 +207,34 @@ window.Quarto = {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">People</h1>
+</div>
 
 
 
+<div class="quarto-title-meta">
 
-<section id="research-staff" class="level2">
-<h2 class="anchored" data-anchor-id="research-staff">Research Staff</h2>
-<div id="listing-research-staff" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1759250095783" data-listing-reading-time-sort="2" data-listing-word-count-sort="248">
-<a href="./people/staff/jelena_prokic.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-center">
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div id="listing-people" class="hl-people quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-4">
+<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1796404736034" data-listing-reading-time-sort="2" data-listing-word-count-sort="248">
+<a href="./people/staff/jelena_prokic.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="./img/jelena.jpg" class="thumbnail-image card-img" style="height: 225px;">
+<img loading="lazy" src="./img/jelena.jpg" class="thumbnail-image card-img" style="height: 150px;">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -288,11 +246,27 @@ Lab Director
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-listing-file-modified-sort="1759250095783" data-listing-reading-time-sort="1" data-listing-word-count-sort="101">
-<a href="./people/staff/aron_vandepol.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-center">
+<div class="g-col-1" data-index="1" data-listing-file-modified-sort="1796404736033" data-listing-reading-time-sort="1" data-listing-word-count-sort="22">
+<a href="./people/affiliated/mirjam_de_bruijn.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="./img/aron.jpg" class="thumbnail-image card-img" style="height: 225px;">
+<img loading="lazy" src="./img/MdB.jpg" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Mirjam de Bruijn
+</h5>
+<div class="card-subtitle listing-subtitle">
+Professor Contemporary History and Anthropology of Africa
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="2" data-listing-file-modified-sort="1796404736034" data-listing-reading-time-sort="1" data-listing-word-count-sort="94">
+<a href="./people/staff/aron_vandepol.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./img/aron.jpg" class="thumbnail-image card-img" style="height: 150px;">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -304,11 +278,11 @@ PhD Student
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-listing-file-modified-sort="1759250095783" data-listing-reading-time-sort="1" data-listing-word-count-sort="35">
-<a href="./people/staff/bruno_allahissem.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-center">
+<div class="g-col-1" data-index="3" data-listing-file-modified-sort="1796404736034" data-listing-reading-time-sort="1" data-listing-word-count-sort="47">
+<a href="./people/staff/bruno_allahissem.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="https://www.universiteitleiden.nl/binaries/content/gallery/ul2/portraits/humanities/b/2023/b.-bruno-allahissem-231220.jpg/b.-bruno-allahissem-231220.jpg/d200x250" class="thumbnail-image card-img" style="height: 225px;">
+<img loading="lazy" src="https://www.universiteitleiden.nl/binaries/content/gallery/ul2/portraits/humanities/b/2023/b.-bruno-allahissem-231220.jpg/b.-bruno-allahissem-231220.jpg/d200x250" class="thumbnail-image card-img" style="height: 150px;">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -320,27 +294,11 @@ PhD Student
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="3" data-listing-file-modified-sort="1759250095783" data-listing-reading-time-sort="1" data-listing-word-count-sort="12">
-<a href="./people/staff/jiahui_liang.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-center">
+<div class="g-col-1" data-index="4" data-listing-file-modified-sort="1796404736034" data-listing-reading-time-sort="1" data-listing-word-count-sort="102">
+<a href="./people/staff/justin_yeung.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="./img/Photo_Jiahui.png" class="thumbnail-image card-img" style="height: 225px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Jiahui Liang
-</h5>
-<div class="card-subtitle listing-subtitle">
-PhD Student
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="4" data-listing-file-modified-sort="1759250095783" data-listing-reading-time-sort="1" data-listing-word-count-sort="102">
-<a href="./people/staff/justin_yeung.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-center">
-<p class="card-img-top">
-<img loading="lazy" src="https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/832a4cca-60fa-438a-b4a7-73bcbb435ae6/jwny_pic.jpg" class="thumbnail-image card-img" style="height: 225px;">
+<img loading="lazy" src="https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/832a4cca-60fa-438a-b4a7-73bcbb435ae6/jwny_pic.jpg" class="thumbnail-image card-img" style="height: 150px;">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -352,11 +310,11 @@ PhD Student
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="5" data-listing-file-modified-sort="1759250095783" data-listing-reading-time-sort="1" data-listing-word-count-sort="35">
-<a href="./people/staff/luca_bruls.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-center">
+<div class="g-col-1" data-index="5" data-listing-file-modified-sort="1796404736034" data-listing-reading-time-sort="1" data-listing-word-count-sort="44">
+<a href="./people/staff/luca_bruls.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="https://decodingdigitalmedia.org/wp-content/uploads/2022/02/luca-768x953.jpg" class="thumbnail-image card-img" style="height: 225px;">
+<img loading="lazy" src="https://decodingdigitalmedia.org/wp-content/uploads/2022/02/luca-768x953.jpg" class="thumbnail-image card-img" style="height: 150px;">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -368,51 +326,27 @@ PhD Student
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="6" data-listing-file-modified-sort="1759250095783" data-listing-reading-time-sort="2" data-listing-word-count-sort="275">
-<a href="./people/staff/matthew_sung.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-center">
+<div class="g-col-1" data-index="6" data-listing-file-modified-sort="1796404736034" data-listing-reading-time-sort="2" data-listing-word-count-sort="206">
+<a href="./people/staff/matthew_sung.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="./img/m_sung00004-2.png" class="thumbnail-image card-img" style="height: 225px;">
+<img loading="lazy" src="./img/m_sung00004-2.png" class="thumbnail-image card-img" style="height: 150px;">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
 Matthew Sung
 </h5>
 <div class="card-subtitle listing-subtitle">
-PhD Student
+Postdoc
 </div>
 </div>
 </div></a>
 </div>
-</div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div>
-</section>
-<section id="affiliated-researchers" class="level2">
-<h2 class="anchored" data-anchor-id="affiliated-researchers">Affiliated Researchers</h2>
-<div id="listing-affiliated" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1759250095782" data-listing-reading-time-sort="1" data-listing-word-count-sort="19">
-<a href="./people/affiliated/carolina_zucchi.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-center">
+<div class="g-col-1" data-index="7" data-listing-file-modified-sort="1796404736033" data-listing-reading-time-sort="1" data-listing-word-count-sort="14">
+<a href="./people/affiliated/chris_handy.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="https://www.arabistik.uni-bayreuth.de/pool/bilder/Zucchi-Carolina.jpg" class="thumbnail-image card-img" style="height: 225px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Carolina Zucchi
-</h5>
-<div class="card-subtitle listing-subtitle">
-External PhD Student
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-listing-file-modified-sort="1759250095782" data-listing-reading-time-sort="1" data-listing-word-count-sort="14">
-<a href="./people/affiliated/chris_handy.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-center">
-<p class="card-img-top">
-<img loading="lazy" src="https://www.universiteitleiden.nl/binaries/content/gallery/ul2/portraits/humanities/c/2024/c.-christopher-handy-240119.jpg/c.-christopher-handy-240119.jpg/d200x250" class="thumbnail-image card-img" style="height: 225px;">
+<img loading="lazy" src="https://www.universiteitleiden.nl/binaries/content/gallery/ul2/portraits/humanities/c/2024/c.-christopher-handy-240119.jpg/c.-christopher-handy-240119.jpg/d200x250" class="thumbnail-image card-img" style="height: 150px;">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -424,63 +358,69 @@ Software Developer
 </div>
 </div></a>
 </div>
+<div class="g-col-1" data-index="8" data-listing-file-modified-sort="1796404736033" data-listing-reading-time-sort="1" data-listing-word-count-sort="9">
+<a href="./people/affiliated/alexis_liao.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./img/alexis.png" class="thumbnail-image card-img" style="height: 150px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Alexis Liao
+</h5>
+<div class="card-subtitle listing-subtitle">
+MA Student
+</div>
+</div>
+</div></a>
+</div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
-</section>
 <section id="alumni" class="level2">
 <h2 class="anchored" data-anchor-id="alumni">Alumni</h2>
 <div id="listing-alumni" class="quarto-listing quarto-listing-container-table">
-<div class="listing-actions-group">
-   <div class="input-group input-group-sm quarto-listing-sort">
-    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
-    <select id="listing-alumni-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-alumni'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
-      <option value="" disabled="" selected="" hidden="">Order By</option>
-      <option value="index" data-direction="asc">Default</option>
-      <option value="listing-title-sort" data-direction="asc">
-        Name
-      </option>
-      <option value="listing-subtitle" data-direction="asc">
-        Role
-      </option>
-      <option value="listing-started" data-direction="asc">
-        Started
-      </option>
-      <option value="listing-ended" data-direction="asc">
-        Ended
-      </option>
-    </select>
-  </div>
-    <div class="input-group input-group-sm quarto-listing-filter">
-      <span class="input-group-text"><i class="bi bi-search"></i></span>
-      <input type="text" class="search form-control" placeholder="Filter">
-    </div>
-</div>
 <table class="quarto-listing-table table">
 <thead>
 <tr>
 
 <th>
-<a class="sort" data-sort="listing-title-sort" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Name</a>
+Name
 </th>
 
 <th>
-<a class="sort" data-sort="listing-subtitle" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Role</a>
+Role
 </th>
 
 <th>
-<a class="sort" data-sort="listing-started" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Started</a>
+Started
 </th>
 
 <th>
-<a class="sort" data-sort="listing-ended" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Ended</a>
+Ended
 </th>
 
 </tr>
 </thead>
 <tbody class="list">
 
-<tr data-index="0" data-listing-file-modified-sort="1759250095783" data-listing-reading-time-sort="1" data-listing-word-count-sort="124" data-listing-title-sort="Ruben Ros" data-listing-filename-sort="ruben_ros.qmd">
+<tr data-index="0" data-listing-file-modified-sort="1796404736034" data-listing-reading-time-sort="1" data-listing-word-count-sort="12" data-listing-title-sort="Jiahui Liang" data-listing-filename-sort="jiahui_liang.qmd">
+<td>
+<a href="./people/alumni/jiahui_liang.html" class="title listing-title">Jiahui Liang</a>
+</td>
+<td>
+<span class="listing-subtitle">Former PhD Student</span>
+</td>
+<td>
+<span class="listing-started">September 2022 </span>
+</td>
+<td>
+<span class="listing-ended">February 2026</span>
+</td>
+
+</tr>
+
+<tr data-index="1" data-listing-file-modified-sort="1796404736034" data-listing-reading-time-sort="1" data-listing-word-count-sort="124" data-listing-title-sort="Ruben Ros" data-listing-filename-sort="ruben_ros.qmd">
 <td>
 <a href="./people/alumni/ruben_ros.html" class="title listing-title">Ruben Ros</a>
 </td>
@@ -496,7 +436,7 @@ Software Developer
 
 </tr>
 
-<tr data-index="1" data-listing-file-modified-sort="1759250095783" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Jing Chen" data-listing-filename-sort="jing_chen.qmd">
+<tr data-index="2" data-listing-file-modified-sort="1796404736034" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Jing Chen" data-listing-filename-sort="jing_chen.qmd">
 <td>
 <a href="./people/alumni/jing_chen.html" class="title listing-title">Jing Chen</a>
 </td>
@@ -512,7 +452,7 @@ Software Developer
 
 </tr>
 
-<tr data-index="2" data-listing-file-modified-sort="1759250095783" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Manshan Hui" data-listing-filename-sort="manshan_hui.qmd">
+<tr data-index="3" data-listing-file-modified-sort="1796404736034" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-title-sort="Manshan Hui" data-listing-filename-sort="manshan_hui.qmd">
 <td>
 <a href="./people/alumni/manshan_hui.html" class="title listing-title">Manshan Hui</a>
 </td>
@@ -528,7 +468,7 @@ Software Developer
 
 </tr>
 
-<tr data-index="3" data-listing-file-modified-sort="1759250095783" data-listing-reading-time-sort="1" data-listing-word-count-sort="101" data-listing-title-sort="Jiehai Liu" data-listing-filename-sort="jiehai_liu.qmd">
+<tr data-index="4" data-listing-file-modified-sort="1796404736034" data-listing-reading-time-sort="1" data-listing-word-count-sort="101" data-listing-title-sort="Jiehai Liu" data-listing-filename-sort="jiehai_liu.qmd">
 <td>
 <a href="./people/alumni/jiehai_liu.html" class="title listing-title">Jiehai Liu</a>
 </td>
@@ -544,7 +484,7 @@ Software Developer
 
 </tr>
 
-<tr data-index="4" data-listing-file-modified-sort="1759250095783" data-listing-reading-time-sort="1" data-listing-word-count-sort="43" data-listing-title-sort="Ada Shi" data-listing-filename-sort="ada_shi.qmd">
+<tr data-index="5" data-listing-file-modified-sort="1796404736034" data-listing-reading-time-sort="1" data-listing-word-count-sort="43" data-listing-title-sort="Ada Shi" data-listing-filename-sort="ada_shi.qmd">
 <td>
 <a href="./people/alumni/ada_shi.html" class="title listing-title">Ada Shi</a>
 </td>
@@ -560,6 +500,22 @@ Software Developer
 
 </tr>
 
+<tr data-index="6" data-listing-file-modified-sort="1796404736034" data-listing-reading-time-sort="1" data-listing-word-count-sort="19" data-listing-title-sort="Carolina Zucchi" data-listing-filename-sort="carolina_zucchi.qmd">
+<td>
+<a href="./people/alumni/carolina_zucchi.html" class="title listing-title">Carolina Zucchi</a>
+</td>
+<td>
+<span class="listing-subtitle">External PhD Student</span>
+</td>
+<td>
+<span class="listing-started">Winter 2023</span>
+</td>
+<td>
+<span class="listing-ended">Winter 2024</span>
+</td>
+
+</tr>
+
 </tbody>
 </table>
 <div class="listing-no-matching d-none">No matching items</div>
@@ -569,12 +525,7 @@ Software Developer
 
 </section>
 
-<div class="quarto-listing quarto-listing-container-grid" id="listing-research-assistants">
-<div class="list grid quarto-listing-cols-3">
-
-</div>
-<div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -653,7 +604,8 @@ Software Developer
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -662,8 +614,69 @@ Software Developer
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -677,6 +690,7 @@ Software Developer
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -839,44 +853,54 @@ Software Developer
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -975,17 +999,32 @@ Software Developer
     }
   });
   </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
+<p>© 2025 Leiden HumAN, Faculty of Humanities, Leiden University</p>
+</div>   
     <div class="nav-footer-center">
-<p>Copyright 2025 © Leiden HumAN</p>
-</div>
-    <div class="nav-footer-right">
       &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="./contact.html">
+<p>Contact</p>
+</a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/LeidenHuman/LeidenHuman.github.io">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
     </div>
   </div>
 </footer>

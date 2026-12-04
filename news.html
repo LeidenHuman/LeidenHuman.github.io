@@ -2,17 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.25">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>News</title>
+<title>News | Leiden HumAN</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -34,15 +40,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-fc13e24cd7a4aef3b06b188de6bbe619.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-3b9ac7609eb831fa6f16385e8ffca0c9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -80,9 +86,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-author','listing-image','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-date','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -92,16 +98,10 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -132,11 +132,11 @@ window.Quarto = {
 
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
@@ -144,11 +144,16 @@ window.Quarto = {
     <img src="././img/logo.png" alt="" class="navbar-logo dark-content">
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.universiteitleiden.nl/en/humanities"> 
+<span class="menu-text">Universiteit Leiden, Faculty of Humanities</span></a>
+  </li>  
+</ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link active" href="./news.html" aria-current="page"> 
@@ -159,8 +164,8 @@ window.Quarto = {
 <span class="menu-text">People</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./publications.html"> 
-<span class="menu-text">Publications</span></a>
+    <a class="nav-link" href="./projects.html"> 
+<span class="menu-text">Projects</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./contact.html"> 
@@ -170,6 +175,7 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -177,650 +183,487 @@ window.Quarto = {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(20)</span></div><div class="category" data-category="QkVSVA==">BERT <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q29tcHV0YXRpb25hbCUyMExpbmd1aXN0aWNz">Computational Linguistics <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q29uZmVyZW5jZQ==">Conference <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RGVlcCUyMGxlYXJuaW5n">Deep learning <span class="quarto-category-count">(3)</span></div><div class="category" data-category="RGlhbGVjdG9sb2d5">Dialectology <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RGlhbGVjdG9tZXRyeQ==">Dialectometry <span class="quarto-category-count">(1)</span></div><div class="category" data-category="SW5kb25lc2lh">Indonesia <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TGVpZGVuJTIwSHVtQU4=">Leiden HumAN <span class="quarto-category-count">(2)</span></div><div class="category" data-category="TExNcw==">LLMs <span class="quarto-category-count">(3)</span></div><div class="category" data-category="TmV3JTIwbWVtYmVy">New member <span class="quarto-category-count">(2)</span></div><div class="category" data-category="TmV3cw==">News <span class="quarto-category-count">(2)</span></div><div class="category" data-category="T3hmb3JkJTIwSW50ZXJuZXQlMjBJbnN0aXR1dGU=">Oxford Internet Institute <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VGFsaw==">Talk <span class="quarto-category-count">(3)</span></div><div class="category" data-category="VGFsa3M=">Talks <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VGV4dCUyMGFsaWdubWVudA==">Text alignment <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VmFjYW5jeQ==">Vacancy <span class="quarto-category-count">(2)</span></div><div class="category" data-category="V29ya3Nob3A=">Workshop <span class="quarto-category-count">(8)</span></div></div></div>
+    
 <!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">News</h1>
+</div>
 
 
 
+<div class="quarto-title-meta">
 
-<nav aria-label="breadcrumb">
-  <ol class="breadcrumb">
-    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-    <li class="breadcrumb-item active" aria-current="page">News</li>
-  </ol>
-</nav>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
 
 
 
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="TmV3cw==" data-listing-date-sort="1723680000000" data-listing-file-modified-sort="1759250095784" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="150">
-<div class="thumbnail"><a href="./posts/2024-08-15-JUSTIN-PHD.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
+<div class="quarto-post image-right" data-index="0" data-categories="TmV3cyUyQ0V2ZW50" data-listing-date-sort="1795478400000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="190">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2024-08-15-JUSTIN-PHD.html" class="no-external">Congratulations Justin!</a>
+<a href="./posts/2026-11-22-Luca.html" class="no-external-icon">Film screening: Errands For Love (Rawaha lil-mahabba)</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmV3cw=='); return false;">News</div>
-
+<div class="listing-description">
+<a href="./posts/2026-11-22-Luca.html" class="no-external-icon">
+We are pleased to announce the screening of <strong><em>Errands For Love</em></strong> (<em>Rawaha lil-mahabba</em>, رواحة للمحبة), an ethnographic film directed by Luca Bruls and Jilles van Kleef, made as part of Luca’s PhD fieldwork.
+</a>
 </div>
-<div class="delink listing-description"><a href="./posts/2024-08-15-JUSTIN-PHD.html" class="no-external">
-We are happy to announce that Justin has been accepted as a PhD student at the Complex Connection Lab, Network Science Institute, Northeastern University! This is an…
-</a></div>
 </div>
 <div class="metadata">
-<a href="./posts/2024-08-15-JUSTIN-PHD.html" class="no-external">
+<a href="./posts/2026-11-22-Luca.html" class="no-external-icon">
 <div class="listing-date">
-Aug 15, 2024
-</div>
-<div class="listing-author">
-Admin
+24 November 2026
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="VmFjYW5jeQ==" data-listing-date-sort="1723075200000" data-listing-file-modified-sort="1759250095784" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="319">
-<div class="thumbnail"><a href="./posts/2024-08-08-RA-SAHEL.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
+<div class="quarto-post image-right" data-index="1" data-categories="TmV3cyUyQ1dvcmtzaG9w" data-listing-date-sort="1790208000000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="89">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2024-08-08-RA-SAHEL.html" class="no-external">Research Assistantship for Digital Warfare in the Sahel</a>
+<a href="./posts/2026-09-21-Luca.html" class="no-external-icon">Luca Bruls at the STIAS workshop on Digital Humanities and AI in African Studies</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('VmFjYW5jeQ=='); return false;">Vacancy</div>
-
+<div class="listing-description">
+<a href="./posts/2026-09-21-Luca.html" class="no-external-icon">
+From 21 to 24 September 2026, Luca Bruls participated in the workshop <em>Digital Humanities and Artificial Intelligence in African Studies: Towards Sustainable and Equitable Practices</em>, held at the Stellenbosch Institute…<strong><em></em></strong>
+</a>
 </div>
-<div class="delink listing-description"><a href="./posts/2024-08-08-RA-SAHEL.html" class="no-external">
-The Leiden University Institute for History invites applications for a research assistant for the NWO-funded project ‘Digital warfare in the Sahel: popular networks of war…
-</a></div>
 </div>
 <div class="metadata">
-<a href="./posts/2024-08-08-RA-SAHEL.html" class="no-external">
+<a href="./posts/2026-09-21-Luca.html" class="no-external-icon">
 <div class="listing-date">
-Aug 8, 2024
-</div>
-<div class="listing-author">
-Admin
+24 September 2026
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-categories="TmV3cw==" data-listing-date-sort="1717200000000" data-listing-file-modified-sort="1759250095784" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="102">
-<div class="thumbnail"><a href="./posts/2024-06-01-ARON-KJG.html" class="no-external">
-
-<img loading="lazy" src="./img/kjg_aron.jpeg" class="thumbnail-image">
-
-</a></div>
+<div class="quarto-post image-right" data-index="2" data-categories="TmV3cyUyQ1BoRA==" data-listing-date-sort="1770940800000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="125">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2024-06-01-ARON-KJG.html" class="no-external">Aron starts SNU Kyujanggak Junior Research Fellow</a>
+<a href="./posts/2026-02-13-Matthew-PHD.html" class="no-external-icon">Matthew Sung successfully defends his PhD</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmV3cw=='); return false;">News</div>
-
+<div class="listing-description">
+<a href="./posts/2026-02-13-Matthew-PHD.html" class="no-external-icon">
+On 13 February 2026, Matthew Sung successfully defended his PhD dissertation on tonal and segmental dialect variation in Yue. Congratulations, Matthew!
+</a>
 </div>
-<div class="delink listing-description"><a href="./posts/2024-06-01-ARON-KJG.html" class="no-external">
-We are pleased to announce that Aron has been selected as a Junior Research Fellow at the Kyujanggak Institute of Seoul National University in South Korea! This prestigious…
-</a></div>
 </div>
 <div class="metadata">
-<a href="./posts/2024-06-01-ARON-KJG.html" class="no-external">
+<a href="./posts/2026-02-13-Matthew-PHD.html" class="no-external-icon">
 <div class="listing-date">
-Jun 1, 2024
-</div>
-<div class="listing-author">
-Admin
+13 February 2026
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="3" data-categories="Q29uZmVyZW5jZSUyQ0NvbXB1dGF0aW9uYWwlMjBMaW5ndWlzdGljcw==" data-listing-date-sort="1711584000000" data-listing-file-modified-sort="1759250095784" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="144">
-<div class="thumbnail"><a href="./posts/2024-03-28-CLIN34.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
+<div class="quarto-post image-right" data-index="3" data-categories="TmV3cyUyQ1BoRA==" data-listing-date-sort="1762819200000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="56">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2024-03-28-CLIN34.html" class="no-external">Computational Linguistics in the Netherlands (CLIN 34)</a>
+<a href="./posts/2025-11-11-RUBEN-PHD.html" class="no-external-icon">Ruben Ros successfully defended his PhD</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('Q29uZmVyZW5jZQ=='); return false;">Conference</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Q29tcHV0YXRpb25hbCUyMExpbmd1aXN0aWNz'); return false;">Computational Linguistics</div>
-
+<div class="listing-description">
+<a href="./posts/2025-11-11-RUBEN-PHD.html" class="no-external-icon">
+On 11 November 2025, Ruben Ros successfully defended his PhD dissertation on technocratic reasoning in Dutch parliamentary debate. Congratulations, Ruben!
+</a>
 </div>
-<div class="delink listing-description"><a href="./posts/2024-03-28-CLIN34.html" class="no-external">
-The 34th Meeting of Computational Linguistics in The Netherlands (CLIN 34), organized by the Leiden University Centre for Linguistics (LUCL), in collaboration with the…
-</a></div>
 </div>
 <div class="metadata">
-<a href="./posts/2024-03-28-CLIN34.html" class="no-external">
+<a href="./posts/2025-11-11-RUBEN-PHD.html" class="no-external-icon">
 <div class="listing-date">
-Mar 28, 2024
-</div>
-<div class="listing-author">
-Jelena Prokic
+11 November 2025
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="4" data-categories="V29ya3Nob3AlMkNEaWFsZWN0b21ldHJ5" data-listing-date-sort="1707264000000" data-listing-file-modified-sort="1759250095784" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="211">
-<div class="thumbnail"><a href="./posts/2024-02-07-intro-to-dialectometry.html" class="no-external">
-
-<p class="card-img-top"><img src="img/ITD.jpeg"  class="thumbnail-image card-img"/></p>
-
-</a></div>
+<div class="quarto-post image-right" data-index="4" data-categories="TmV3cw==" data-listing-date-sort="1723680000000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="150">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2024-02-07-intro-to-dialectometry.html" class="no-external">Introduction to Dialectometry</a>
+<a href="./posts/2024-08-15-JUSTIN-PHD.html" class="no-external-icon">Congratulations Justin!</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('V29ya3Nob3A='); return false;">Workshop</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('RGlhbGVjdG9tZXRyeQ=='); return false;">Dialectometry</div>
-
+<div class="listing-description">
+<a href="./posts/2024-08-15-JUSTIN-PHD.html" class="no-external-icon">
+We are happy to announce that Justin has been accepted as a PhD student at the Complex Connection Lab, Network Science Institute, Northeastern University! This is an incredible achievement for Justin and a testament to…
+</a>
 </div>
-<div class="delink listing-description"><a href="./posts/2024-02-07-intro-to-dialectometry.html" class="no-external">
-Many proposals of dialect classification use isoglosses to identify dialect areas. However, isogloss maps are often messy, and they are also susceptible to some further…
-</a></div>
 </div>
 <div class="metadata">
-<a href="./posts/2024-02-07-intro-to-dialectometry.html" class="no-external">
+<a href="./posts/2024-08-15-JUSTIN-PHD.html" class="no-external-icon">
 <div class="listing-date">
-Feb 7, 2024
-</div>
-<div class="listing-author">
-Matthew Sung
+15 August 2024
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="5" data-categories="V29ya3Nob3AlMkNEZWVwJTIwbGVhcm5pbmc=" data-listing-date-sort="1707177600000" data-listing-file-modified-sort="1759250095784" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="432">
-<div class="thumbnail"><a href="./posts/2024-02-06-deep-learning-for-beginners-2024.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
+<div class="quarto-post image-right" data-index="5" data-categories="VmFjYW5jeQ==" data-listing-date-sort="1723075200000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="319">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2024-02-06-deep-learning-for-beginners-2024.html" class="no-external">Deep Learning for the Humanities Workshop</a>
+<a href="./posts/2024-08-08-RA-SAHEL.html" class="no-external-icon">Research Assistantship for Digital Warfare in the Sahel</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('V29ya3Nob3A='); return false;">Workshop</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('RGVlcCUyMGxlYXJuaW5n'); return false;">Deep learning</div>
-
+<div class="listing-description">
+<a href="./posts/2024-08-08-RA-SAHEL.html" class="no-external-icon">
+The Leiden University Institute for History invites applications for a research assistant for the NWO-funded project ‘Digital warfare in the Sahel: popular networks of war and Cultural Violence’. This interdisciplinary…
+</a>
 </div>
-<div class="delink listing-description"><a href="./posts/2024-02-06-deep-learning-for-beginners-2024.html" class="no-external">
-Deep-learning has been used in many recent applications You’ve likely seen use cases such as Stable diffusion - image generation, ChatGPT text generation, image…
-</a></div>
 </div>
 <div class="metadata">
-<a href="./posts/2024-02-06-deep-learning-for-beginners-2024.html" class="no-external">
+<a href="./posts/2024-08-08-RA-SAHEL.html" class="no-external-icon">
 <div class="listing-date">
-Feb 6, 2024
-</div>
-<div class="listing-author">
-Aron van de Pol
+8 August 2024
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="6" data-categories="VGFsayUyQ0xlaWRlbiUyMEh1bUFOJTJDT3hmb3JkJTIwSW50ZXJuZXQlMjBJbnN0aXR1dGUlMkNJbmRvbmVzaWE=" data-listing-date-sort="1706659200000" data-listing-file-modified-sort="1759250095784" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="202">
-<div class="thumbnail"><a href="./posts/2024-01-31-oii-indonesia-talk.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
+<div class="quarto-post image-right" data-index="6" data-categories="TmV3cw==" data-listing-date-sort="1717200000000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="102">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2024-01-31-oii-indonesia-talk.html" class="no-external">Leiden HumAN researchers talk at Oxford Internet Institute</a>
+<a href="./posts/2024-06-01-ARON-KJG.html" class="no-external-icon">Aron starts SNU Kyujanggak Junior Research Fellow</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('VGFsaw=='); return false;">Talk</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TGVpZGVuJTIwSHVtQU4='); return false;">Leiden HumAN</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('T3hmb3JkJTIwSW50ZXJuZXQlMjBJbnN0aXR1dGU='); return false;">Oxford Internet Institute</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('SW5kb25lc2lh'); return false;">Indonesia</div>
-
+<div class="listing-description">
+<a href="./posts/2024-06-01-ARON-KJG.html" class="no-external-icon">
+We are pleased to announce that Aron has been selected as a Junior Research Fellow at the Kyujanggak Institute of Seoul National University in South Korea! This prestigious fellowship will allow him to spend nine…
+</a>
 </div>
-<div class="delink listing-description"><a href="./posts/2024-01-31-oii-indonesia-talk.html" class="no-external">
-Leiden HumAN researchers Wang Ngai Yeung and Leiden Institute for Area Studies researcher Dr.&nbsp;Rizal Shidiq will present at the upcoming event at the Oxford Internet…
-</a></div>
 </div>
 <div class="metadata">
-<a href="./posts/2024-01-31-oii-indonesia-talk.html" class="no-external">
+<a href="./posts/2024-06-01-ARON-KJG.html" class="no-external-icon">
 <div class="listing-date">
-Jan 31, 2024
-</div>
-<div class="listing-author">
-Admin
+1 June 2024
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="7" data-categories="V29ya3Nob3A=" data-listing-date-sort="1702339200000" data-listing-file-modified-sort="1759250095784" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="181">
-<div class="thumbnail"><a href="./posts/2023-12-12-POLISONI-workshop.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
+<div class="quarto-post image-right" data-index="7" data-categories="Q29uZmVyZW5jZSUyQ0NvbXB1dGF0aW9uYWwlMjBMaW5ndWlzdGljcw==" data-listing-date-sort="1711584000000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="144">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2023-12-12-POLISONI-workshop.html" class="no-external">Political Social Networks in Indonesia 15 Dec 2023</a>
+<a href="./posts/2024-03-28-CLIN34.html" class="no-external-icon">Computational Linguistics in the Netherlands (CLIN 34)</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('V29ya3Nob3A='); return false;">Workshop</div>
-
+<div class="listing-description">
+<a href="./posts/2024-03-28-CLIN34.html" class="no-external-icon">
+The 34th Meeting of Computational Linguistics in The Netherlands (CLIN 34), organized by the Leiden University Centre for Linguistics (LUCL), in collaboration with the Leiden Institute of Advanced Computer Science…
+</a>
 </div>
-<div class="delink listing-description"><a href="./posts/2023-12-12-POLISONI-workshop.html" class="no-external">
-Political social networks in Indonesia is a multidisciplinary project aiming at creating a large-scale digital database of the profiles of aspiring politicians for the…
-</a></div>
 </div>
 <div class="metadata">
-<a href="./posts/2023-12-12-POLISONI-workshop.html" class="no-external">
+<a href="./posts/2024-03-28-CLIN34.html" class="no-external-icon">
 <div class="listing-date">
-Dec 12, 2023
-</div>
-<div class="listing-author">
-Admin
+28 March 2024
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="8" data-categories="TExNcw==" data-listing-date-sort="1701820800000" data-listing-file-modified-sort="1759250095784" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="44">
-<div class="thumbnail"><a href="./posts/2023-12-06-SAILS-workshop.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
+<div class="quarto-post image-right" data-index="8" data-categories="V29ya3Nob3AlMkNEaWFsZWN0b21ldHJ5" data-listing-date-sort="1707264000000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="211">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2023-12-06-SAILS-workshop.html" class="no-external">SAILS Workshop - December 2023</a>
+<a href="./posts/2024-02-07-intro-to-dialectometry.html" class="no-external-icon">Introduction to Dialectometry</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('TExNcw=='); return false;">LLMs</div>
-
+<div class="listing-description">
+<a href="./posts/2024-02-07-intro-to-dialectometry.html" class="no-external-icon">
+Many proposals of dialect classification use isoglosses to identify dialect areas. However, isogloss maps are often messy, and they are also susceptible to some further problems: 1) features shown on a map can…
+</a>
 </div>
-<div class="delink listing-description"><a href="./posts/2023-12-06-SAILS-workshop.html" class="no-external">
-On Friday, 8 December, Jelena Prokic will will take part in the discussion panel at the SAILS workshop titled “AI and LLMs: Keeping the Linguist in the Loop” at Leiden…
-</a></div>
 </div>
 <div class="metadata">
-<a href="./posts/2023-12-06-SAILS-workshop.html" class="no-external">
+<a href="./posts/2024-02-07-intro-to-dialectometry.html" class="no-external-icon">
 <div class="listing-date">
-Dec 6, 2023
-</div>
-<div class="listing-author">
-Admin
+7 February 2024
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="9" data-categories="VGFsa3MlMkNMTE1z" data-listing-date-sort="1701302400000" data-listing-file-modified-sort="1759250095784" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="94">
-<div class="thumbnail"><a href="./posts/2023-11-30-clariah.html" class="no-external">
-
-<p class="card-img-top"><img src="img/primer.png"  class="thumbnail-image card-img"/></p>
-
-</a></div>
+<div class="quarto-post image-right" data-index="9" data-categories="V29ya3Nob3AlMkNEZWVwJTIwbGVhcm5pbmc=" data-listing-date-sort="1707177600000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="432">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2023-11-30-clariah.html" class="no-external">Clariah LLM Talk</a>
+<a href="./posts/2024-02-06-deep-learning-for-beginners-2024.html" class="no-external-icon">Deep Learning for the Humanities Workshop</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('VGFsa3M='); return false;">Talks</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TExNcw=='); return false;">LLMs</div>
-
+<div class="listing-description">
+<a href="./posts/2024-02-06-deep-learning-for-beginners-2024.html" class="no-external-icon">
+Deep-learning has been used in many recent applications You’ve likely seen use cases such as Stable diffusion - image generation, ChatGPT text generation, image classification and, object detection in self-driving…
+</a>
 </div>
-<div class="delink listing-description"><a href="./posts/2023-11-30-clariah.html" class="no-external">
-Aron’s presentation at the CLARIAH Annual Conference 2023, “Navigating ChatGPT: A Primer on Functionality, Safety, and Academic Use,” offered a succinct exploration into the…
-</a></div>
 </div>
 <div class="metadata">
-<a href="./posts/2023-11-30-clariah.html" class="no-external">
+<a href="./posts/2024-02-06-deep-learning-for-beginners-2024.html" class="no-external-icon">
 <div class="listing-date">
-Nov 30, 2023
-</div>
-<div class="listing-author">
-Aron van de Pol
+6 February 2024
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="10" data-categories="TmV3JTIwbWVtYmVy" data-listing-date-sort="1700697600000" data-listing-file-modified-sort="1759250095783" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="49">
-<div class="thumbnail"><a href="./posts/2023-11-23-new-member-ada.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
+<div class="quarto-post image-right" data-index="10" data-categories="VGFsayUyQ0xlaWRlbiUyMEh1bUFOJTJDT3hmb3JkJTIwSW50ZXJuZXQlMjBJbnN0aXR1dGUlMkNJbmRvbmVzaWE=" data-listing-date-sort="1706659200000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="202">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2023-11-23-new-member-ada.html" class="no-external">Welcoming new member - Ada Shi November 2023</a>
+<a href="./posts/2024-01-31-oii-indonesia-talk.html" class="no-external-icon">Leiden HumAN researchers talk at Oxford Internet Institute</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmV3JTIwbWVtYmVy'); return false;">New member</div>
-
+<div class="listing-description">
+<a href="./posts/2024-01-31-oii-indonesia-talk.html" class="no-external-icon">
+Leiden HumAN researchers Wang Ngai Yeung and Leiden Institute for Area Studies researcher Dr.&nbsp;Rizal Shidiq will present at the upcoming event at the Oxford Internet Institute (OII) on their latest work Political Social…
+</a>
 </div>
-<div class="delink listing-description"><a href="./posts/2023-11-23-new-member-ada.html" class="no-external">
-Ada Shi has joined HumAN lab in November 2023. She is a third-year Bachelor’s Communication Science student at the University of Amsterdam. Ada will work as a research…
-</a></div>
 </div>
 <div class="metadata">
-<a href="./posts/2023-11-23-new-member-ada.html" class="no-external">
+<a href="./posts/2024-01-31-oii-indonesia-talk.html" class="no-external-icon">
 <div class="listing-date">
-Nov 23, 2023
-</div>
-<div class="listing-author">
-Admin
+31 January 2024
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="11" data-categories="V29ya3Nob3AlMkNMTE1z" data-listing-date-sort="1699142400000" data-listing-file-modified-sort="1759250095783" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="167">
-<div class="thumbnail"><a href="./posts/2023-11-05-llms-humanities-workshop.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
+<div class="quarto-post image-right" data-index="11" data-categories="V29ya3Nob3A=" data-listing-date-sort="1702339200000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="181">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2023-11-05-llms-humanities-workshop.html" class="no-external">Applications of Large Language Models to the Humanities Workshop 21 Nov 2023</a>
+<a href="./posts/2023-12-12-POLISONI-workshop.html" class="no-external-icon">Political Social Networks in Indonesia 15 Dec 2023</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('V29ya3Nob3A='); return false;">Workshop</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TExNcw=='); return false;">LLMs</div>
-
+<div class="listing-description">
+<a href="./posts/2023-12-12-POLISONI-workshop.html" class="no-external-icon">
+Political social networks in Indonesia is a multidisciplinary project aiming at creating a large-scale digital database of the profiles of aspiring politicians for the upcoming 2024 general elections in Indonesia. On…
+</a>
 </div>
-<div class="delink listing-description"><a href="./posts/2023-11-05-llms-humanities-workshop.html" class="no-external">
-In this workshop, we will explore different approaches for applying a Large Language Model (like BERT) to a specific tagging problem in the context of Computational…
-</a></div>
 </div>
 <div class="metadata">
-<a href="./posts/2023-11-05-llms-humanities-workshop.html" class="no-external">
+<a href="./posts/2023-12-12-POLISONI-workshop.html" class="no-external-icon">
 <div class="listing-date">
-Nov 5, 2023
-</div>
-<div class="listing-author">
-Admin
+12 December 2023
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="12" data-categories="V29ya3Nob3AlMkNEaWFsZWN0b2xvZ3k=" data-listing-date-sort="1694563200000" data-listing-file-modified-sort="1759250095783" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="288">
-<div class="thumbnail"><a href="./posts/2023-09-13-computational-dialectology-workshop.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
+<div class="quarto-post image-right" data-index="12" data-categories="TExNcw==" data-listing-date-sort="1701820800000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="44">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2023-09-13-computational-dialectology-workshop.html" class="no-external">Workshop on Methods in Dialectology Oct 2023 - Nov 2023</a>
+<a href="./posts/2023-12-06-SAILS-workshop.html" class="no-external-icon">SAILS Workshop - December 2023</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('V29ya3Nob3A='); return false;">Workshop</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('RGlhbGVjdG9sb2d5'); return false;">Dialectology</div>
-
+<div class="listing-description">
+<a href="./posts/2023-12-06-SAILS-workshop.html" class="no-external-icon">
+On Friday, 8 December, Jelena Prokic will will take part in the discussion panel at the SAILS workshop titled “AI and LLMs: Keeping the Linguist in the Loop” at Leiden University. Panel discussion with Sjef Barbiers…
+</a>
 </div>
-<div class="delink listing-description"><a href="./posts/2023-09-13-computational-dialectology-workshop.html" class="no-external">
-Interested in dialects? Want to know how to analyse dialects? Want to learn how to create linguistic maps? Then this is the workshop for you! This semester, the Leiden…
-</a></div>
 </div>
 <div class="metadata">
-<a href="./posts/2023-09-13-computational-dialectology-workshop.html" class="no-external">
+<a href="./posts/2023-12-06-SAILS-workshop.html" class="no-external-icon">
 <div class="listing-date">
-Sep 13, 2023
-</div>
-<div class="listing-author">
-Admin
+6 December 2023
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="13" data-categories="V29ya3Nob3AlMkNEZWVwJTIwbGVhcm5pbmc=" data-listing-date-sort="1694563200000" data-listing-file-modified-sort="1759250095783" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="160">
-<div class="thumbnail"><a href="./posts/2023-09-13-deep-learning-for-beginners-2024.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
+<div class="quarto-post image-right" data-index="13" data-categories="VGFsa3MlMkNMTE1z" data-listing-date-sort="1701302400000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="94">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2023-09-13-deep-learning-for-beginners-2024.html" class="no-external">Deep Learning for Beginners Feb 2024 - Apr 2024</a>
+<a href="./posts/2023-11-30-clariah.html" class="no-external-icon">Clariah LLM Talk</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('V29ya3Nob3A='); return false;">Workshop</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('RGVlcCUyMGxlYXJuaW5n'); return false;">Deep learning</div>
-
+<div class="listing-description">
+<a href="./posts/2023-11-30-clariah.html" class="no-external-icon">
+Aron’s presentation at the CLARIAH Annual Conference 2023, “Navigating ChatGPT: A Primer on Functionality, Safety, and Academic Use,” offered a succinct exploration into the workings of ChatGPT and large language…
+</a>
 </div>
-<div class="delink listing-description"><a href="./posts/2023-09-13-deep-learning-for-beginners-2024.html" class="no-external">
-Deep-learning has been used in many recent applications. You’ve likely seen use cases such as Stable diffusion, DALL-E image generation, ChatGPT text generation, image…
-</a></div>
 </div>
 <div class="metadata">
-<a href="./posts/2023-09-13-deep-learning-for-beginners-2024.html" class="no-external">
+<a href="./posts/2023-11-30-clariah.html" class="no-external-icon">
 <div class="listing-date">
-Sep 13, 2023
-</div>
-<div class="listing-author">
-Admin
+30 November 2023
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="14" data-categories="VmFjYW5jeQ==" data-listing-date-sort="1688515200000" data-listing-file-modified-sort="1759250095783" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="319">
-<div class="thumbnail"><a href="./posts/2023-07-05-ra-sahel.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
+<div class="quarto-post image-right" data-index="14" data-categories="TmV3JTIwbWVtYmVy" data-listing-date-sort="1700697600000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="49">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2023-07-05-ra-sahel.html" class="no-external">Research Assistantship for Digital Warfare in the Sahel - CLOSED</a>
+<a href="./posts/2023-11-23-new-member-ada.html" class="no-external-icon">Welcoming new member - Ada Shi November 2023</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('VmFjYW5jeQ=='); return false;">Vacancy</div>
-
+<div class="listing-description">
+<a href="./posts/2023-11-23-new-member-ada.html" class="no-external-icon">
+Ada Shi has joined HumAN lab in November 2023. She is a third-year Bachelor’s Communication Science student at the University of Amsterdam. Ada will work as a research assistant in the Digital warfare in the Sahel…
+</a>
 </div>
-<div class="delink listing-description"><a href="./posts/2023-07-05-ra-sahel.html" class="no-external">
-The Leiden University Institute for History invites applications for a research assistant for the NWO-funded project ‘Digital warfare in the Sahel: popular networks of war…
-</a></div>
 </div>
 <div class="metadata">
-<a href="./posts/2023-07-05-ra-sahel.html" class="no-external">
+<a href="./posts/2023-11-23-new-member-ada.html" class="no-external-icon">
 <div class="listing-date">
-Jul 5, 2023
-</div>
-<div class="listing-author">
-Admin
+23 November 2023
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="15" data-categories="VGFsayUyQ0xlaWRlbiUyMEh1bUFO" data-listing-date-sort="1686355200000" data-listing-file-modified-sort="1759250095783" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="308">
-<div class="thumbnail"><a href="./posts/2023-06-10-sails-talk-jelena.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
+<div class="quarto-post image-right" data-index="15" data-categories="V29ya3Nob3AlMkNMTE1z" data-listing-date-sort="1699142400000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="167">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2023-06-10-sails-talk-jelena.html" class="no-external">Sails Lunch Time Seminar The Role of AI in the Humanities</a>
+<a href="./posts/2023-11-05-llms-humanities-workshop.html" class="no-external-icon">Applications of Large Language Models to the Humanities Workshop 21 Nov 2023</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('VGFsaw=='); return false;">Talk</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TGVpZGVuJTIwSHVtQU4='); return false;">Leiden HumAN</div>
-
+<div class="listing-description">
+<a href="./posts/2023-11-05-llms-humanities-workshop.html" class="no-external-icon">
+In this workshop, we will explore different approaches for applying a Large Language Model (like BERT) to a specific tagging problem in the context of Computational Humanities research. Following up on the current…
+</a>
 </div>
-<div class="delink listing-description"><a href="./posts/2023-06-10-sails-talk-jelena.html" class="no-external">
-Ever since the emergence of Artificial Intelligence (AI), the vast majority of research at the intersection of the Humanities and AI was dedicated to the ethical side of AI…
-</a></div>
 </div>
 <div class="metadata">
-<a href="./posts/2023-06-10-sails-talk-jelena.html" class="no-external">
+<a href="./posts/2023-11-05-llms-humanities-workshop.html" class="no-external-icon">
 <div class="listing-date">
-Jun 10, 2023
-</div>
-<div class="listing-author">
-Jelena Prokic
+5 November 2023
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="16" data-categories="TmV3JTIwbWVtYmVy" data-listing-date-sort="1685232000000" data-listing-file-modified-sort="1759250095783" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="61">
-<div class="thumbnail"><a href="./posts/2023-05-28-new-member-justin.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
+<div class="quarto-post image-right" data-index="16" data-categories="V29ya3Nob3AlMkNEaWFsZWN0b2xvZ3k=" data-listing-date-sort="1694563200000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="288">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2023-05-28-new-member-justin.html" class="no-external">Welcoming new member - Justin Yeung</a>
+<a href="./posts/2023-09-13-computational-dialectology-workshop.html" class="no-external-icon">Workshop on Methods in Dialectology Oct 2023 - Nov 2023</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('TmV3JTIwbWVtYmVy'); return false;">New member</div>
-
+<div class="listing-description">
+<a href="./posts/2023-09-13-computational-dialectology-workshop.html" class="no-external-icon">
+Interested in dialects? Want to know how to analyse dialects? Want to learn how to create linguistic maps? Then this is the workshop for you! This semester, the Leiden Dialectology Workshop Series will give 5 workshops…
+</a>
 </div>
-<div class="delink listing-description"><a href="./posts/2023-05-28-new-member-justin.html" class="no-external">
-Justin Yeung is joining Leiden HumAN as a staff researcher starting in May 2023. His research interests include political communication, migration studies and science &amp;…
-</a></div>
 </div>
 <div class="metadata">
-<a href="./posts/2023-05-28-new-member-justin.html" class="no-external">
+<a href="./posts/2023-09-13-computational-dialectology-workshop.html" class="no-external-icon">
 <div class="listing-date">
-May 28, 2023
-</div>
-<div class="listing-author">
-Admin
+13 September 2023
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="17" data-categories="VGFsayUyQ1RleHQlMjBhbGlnbm1lbnQ=" data-listing-date-sort="1683763200000" data-listing-file-modified-sort="1759250095783" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="433">
-<div class="thumbnail"><a href="./posts/2023-05-11-text-alignment-talk.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
+<div class="quarto-post image-right" data-index="17" data-categories="V29ya3Nob3AlMkNEZWVwJTIwbGVhcm5pbmc=" data-listing-date-sort="1694563200000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="160">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2023-05-11-text-alignment-talk.html" class="no-external">Text Alignment Talk with Chris Handy</a>
+<a href="./posts/2023-09-13-deep-learning-for-beginners-2024.html" class="no-external-icon">Deep Learning for Beginners Feb 2024 - Apr 2024</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('VGFsaw=='); return false;">Talk</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('VGV4dCUyMGFsaWdubWVudA=='); return false;">Text alignment</div>
-
+<div class="listing-description">
+<a href="./posts/2023-09-13-deep-learning-for-beginners-2024.html" class="no-external-icon">
+Deep-learning has been used in many recent applications. You’ve likely seen use cases such as Stable diffusion, DALL-E image generation, ChatGPT text generation, image classification and, object detection in…
+</a>
 </div>
-<div class="delink listing-description"><a href="./posts/2023-05-11-text-alignment-talk.html" class="no-external">
-Text alignment is the process of finding similar passages across two or more documents. Text alignment is a process that can be useful in examining multiple versions of a…
-</a></div>
 </div>
 <div class="metadata">
-<a href="./posts/2023-05-11-text-alignment-talk.html" class="no-external">
+<a href="./posts/2023-09-13-deep-learning-for-beginners-2024.html" class="no-external-icon">
 <div class="listing-date">
-May 11, 2023
-</div>
-<div class="listing-author">
-Chris Handy
+13 September 2023
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="18" data-categories="V29ya3Nob3AlMkNCRVJU" data-listing-date-sort="1682035200000" data-listing-file-modified-sort="1759250095783" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="47">
-<div class="thumbnail"><a href="./posts/2023-04-21-Bert-workshop.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
+<div class="quarto-post image-right" data-index="18" data-categories="VmFjYW5jeQ==" data-listing-date-sort="1688515200000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="319">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2023-04-21-Bert-workshop.html" class="no-external">BERT workshop with Enrique Manjavacas</a>
+<a href="./posts/2023-07-05-ra-sahel.html" class="no-external-icon">Research Assistantship for Digital Warfare in the Sahel - CLOSED</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('V29ya3Nob3A='); return false;">Workshop</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('QkVSVA=='); return false;">BERT</div>
-
+<div class="listing-description">
+<a href="./posts/2023-07-05-ra-sahel.html" class="no-external-icon">
+The Leiden University Institute for History invites applications for a research assistant for the NWO-funded project ‘Digital warfare in the Sahel: popular networks of war and Cultural Violence’. This interdisciplinary…
+</a>
 </div>
-<div class="delink listing-description"><a href="./posts/2023-04-21-Bert-workshop.html" class="no-external">
-On the 21th of April, Enrique Manjavacas, a postdoc research at Leiden University’s Centre for Linguistics will give a workshop on the BERT language model, and specifically…
-</a></div>
 </div>
 <div class="metadata">
-<a href="./posts/2023-04-21-Bert-workshop.html" class="no-external">
+<a href="./posts/2023-07-05-ra-sahel.html" class="no-external-icon">
 <div class="listing-date">
-Apr 21, 2023
-</div>
-<div class="listing-author">
-Enrique Manjavacas
+5 July 2023
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="19" data-categories="V29ya3Nob3AlMkNEZWVwJTIwbGVhcm5pbmc=" data-listing-date-sort="1676505600000" data-listing-file-modified-sort="1759250095783" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="198">
-<div class="thumbnail"><a href="./posts/2023-02-16-deep-learning-for-beginners-2023.html" class="no-external">
-
-<div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
-
-</a></div>
+<div class="quarto-post image-right" data-index="19" data-categories="VGFsayUyQ0xlaWRlbiUyMEh1bUFO" data-listing-date-sort="1686355200000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="308">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./posts/2023-02-16-deep-learning-for-beginners-2023.html" class="no-external">Deep Learning Workshop with Aron van de Pol</a>
+<a href="./posts/2023-06-10-sails-talk-jelena.html" class="no-external-icon">Sails Lunch Time Seminar The Role of AI in the Humanities</a>
 </h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('V29ya3Nob3A='); return false;">Workshop</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('RGVlcCUyMGxlYXJuaW5n'); return false;">Deep learning</div>
-
+<div class="listing-description">
+<a href="./posts/2023-06-10-sails-talk-jelena.html" class="no-external-icon">
+Ever since the emergence of Artificial Intelligence (AI), the vast majority of research at the intersection of the Humanities and AI was dedicated to the ethical side of AI and how AI impacts our cultures and…
+</a>
 </div>
-<div class="delink listing-description"><a href="./posts/2023-02-16-deep-learning-for-beginners-2023.html" class="no-external">
-Deep-learning has been used in many recent applications You’ve likely seen use cases such as Stable diffusion, DALL-E image generation, ChatGPT text generation, image…
-</a></div>
 </div>
 <div class="metadata">
-<a href="./posts/2023-02-16-deep-learning-for-beginners-2023.html" class="no-external">
+<a href="./posts/2023-06-10-sails-talk-jelena.html" class="no-external-icon">
 <div class="listing-date">
-Feb 16, 2023
+10 June 2023
 </div>
-<div class="listing-author">
-Aron van de Pol
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="20" data-categories="TmV3JTIwbWVtYmVy" data-listing-date-sort="1685232000000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="61">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2023-05-28-new-member-justin.html" class="no-external-icon">Welcoming new member - Justin Yeung</a>
+</h3>
+<div class="listing-description">
+<a href="./posts/2023-05-28-new-member-justin.html" class="no-external-icon">
+Justin Yeung is joining Leiden HumAN as a staff researcher starting in May 2023. His research interests include political communication, migration studies and science &amp; technology studies (STS). In our group, along…
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/2023-05-28-new-member-justin.html" class="no-external-icon">
+<div class="listing-date">
+28 May 2023
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="21" data-categories="VGFsayUyQ1RleHQlMjBhbGlnbm1lbnQ=" data-listing-date-sort="1683763200000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="433">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2023-05-11-text-alignment-talk.html" class="no-external-icon">Text Alignment Talk with Chris Handy</a>
+</h3>
+<div class="listing-description">
+<a href="./posts/2023-05-11-text-alignment-talk.html" class="no-external-icon">
+Text alignment is the process of finding similar passages across two or more documents. Text alignment is a process that can be useful in examining multiple versions of a document, whether in one or several languages…
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/2023-05-11-text-alignment-talk.html" class="no-external-icon">
+<div class="listing-date">
+11 May 2023
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="22" data-categories="V29ya3Nob3AlMkNCRVJU" data-listing-date-sort="1682035200000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="47">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2023-04-21-Bert-workshop.html" class="no-external-icon">BERT workshop with Enrique Manjavacas</a>
+</h3>
+<div class="listing-description">
+<a href="./posts/2023-04-21-Bert-workshop.html" class="no-external-icon">
+On the 21th of April, Enrique Manjavacas, a postdoc research at Leiden University’s Centre for Linguistics will give a workshop on the BERT language model, and specifically the GysBERT and MacBERT models created with…
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/2023-04-21-Bert-workshop.html" class="no-external-icon">
+<div class="listing-date">
+21 April 2023
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="23" data-categories="V29ya3Nob3AlMkNEZWVwJTIwbGVhcm5pbmc=" data-listing-date-sort="1676505600000" data-listing-file-modified-sort="1796404736034" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="198">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/2023-02-16-deep-learning-for-beginners-2023.html" class="no-external-icon">Deep Learning Workshop with Aron van de Pol</a>
+</h3>
+<div class="listing-description">
+<a href="./posts/2023-02-16-deep-learning-for-beginners-2023.html" class="no-external-icon">
+Deep-learning has been used in many recent applications You’ve likely seen use cases such as Stable diffusion, DALL-E image generation, ChatGPT text generation, image classification and, object detection in…
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="./posts/2023-02-16-deep-learning-for-beginners-2023.html" class="no-external-icon">
+<div class="listing-date">
+16 February 2023
 </div>
 </a>
 </div>
@@ -906,7 +749,8 @@ Aron van de Pol
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -915,8 +759,69 @@ Aron van de Pol
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -930,6 +835,7 @@ Aron van de Pol
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1092,44 +998,54 @@ Aron van de Pol
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1228,17 +1144,32 @@ Aron van de Pol
     }
   });
   </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-      &nbsp;
-    </div>   
+<p>© 2025 Leiden HumAN, Faculty of Humanities, Leiden University</p>
+</div>   
     <div class="nav-footer-center">
-<p>Copyright 2025 © Leiden HumAN</p>
-</div>
-    <div class="nav-footer-right">
       &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="./contact.html">
+<p>Contact</p>
+</a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/LeidenHuman/LeidenHuman.github.io">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
     </div>
   </div>
 </footer>
