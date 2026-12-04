@@ -1,41 +1,44 @@
 ---
-title: Computer Vision for Computational Humanities
-toc: true
-author: 
-    name: Aron van de Pol
-    url: "../people/staff/aron_vandepol.qmd"
-date: 11-19-2024
+title: Computer Vision
+toc: false
 ---
 
-# Computer Vision and The Humanities
+## What is computer vision in the Humanities?
 
-Computer vision - the field that enables machines to "see" and interpret visual information - has transformed how we can analyze images at scale. While originally developed for tasks like facial recognition and autonomous vehicles, these technologies offer powerful new possibilities for humanities research through an approach called "distant viewing." At its core, distant viewing provides a theoretical framework for applying computer vision to computational analysis of digital images while accounting for how images uniquely convey meaning.[@arnold2023a]
+Computer vision is the field of AI that enables computers to interpret images: to recognise objects, read text, compare visual styles and group similar images together. Originally developed for tasks such as face recognition and self-driving cars, it now offers powerful possibilities for Humanities research, where much of the evidence is visual: printed books and newspapers, photographs, advertisements, maps, manuscripts and, increasingly, images shared on social media.
 
-# Distantly viewing Colonial Korean Print shops & Advertisements.
+A central idea in our work is *distant viewing*: analysing large collections of images computationally, while paying close attention to how images convey meaning. Instead of looking at a handful of images one at a time, distant viewing makes it possible to find patterns across thousands of them, and then to return to individual images to interpret what those patterns mean.
 
-At our lab, [Aron](../people/staff/aron_vandepol.qmd) is working on the application of Computer Vision to documents dating to Colonial Korea (1910-1945). This research demonstrates how distant viewing can uncover patterns and meanings in historical visual materials through computational analysis. This project creates structured annotations of historical images, organizes them with contextual metadata, and explores patterns that reveal insights about colonial visual culture.
+## How it works
 
-## 1. Colonial Korean Print shops
+Images are first digitised and organised with their metadata, such as date, place, publisher or source. Computer vision models are then used to:
 
-Using Multi-Instance Learning (MIL), a technique borrowed from the field of medical imagery [see @cai2024], Aron investigates interpretable features that characterize Colonial Korean print shops. Print shops were vital centers of cultural production and knowledge dissemination during the colonial period, serving as spaces where new forms of media, literature, and political discourse were physically produced and circulated. This computational approach allows us to identify and analyze recurring visual patterns, spatial arrangements, and distinctive characteristics that defined these crucial sites of colonial cultural production. The MIL technique is particularly valuable as an yet underexplored technique in the computation humanities. It allows for better understandable feature interpretation when compared to standard convolutional networks or vision transformers, making it especially suitable for humanities research where interpretation and context are crucial.
+- **classify** images, for example by printer, period or genre;
+- **detect** objects and layout elements, such as illustrations, logos or blocks of text;
+- **read** text in images with OCR, including historical and mixed scripts;
+- **describe** images in structured form with vision-language models, which process image and text together;
+- **group** similar images, so that recurring visual themes and styles become visible.
+
+Throughout, we favour methods whose results can be inspected and explained, because in the Humanities the reasons behind a pattern matter as much as the pattern itself.
+
+## Our research
+
+### Colonial Korean print culture
+
+The 1920s saw rapid growth in Korean book, newspaper and magazine production, and print shops were central to it. [Aron van de Pol](../people/staff/aron_vandepol.qmd) classifies the print shops of books published in colonial Korea (1910–1945). He uses Multi-Instance Learning, a technique borrowed from medical imaging, which shows which parts of a page drive a classification, and so makes the results easier to interpret than standard neural networks.
 
 ::: {layout-ncol=2}
+![Attention map of a Multi-Instance Learning model applied to a page from a colonial Korean print shop](../img/patchatt.jpeg){.lightbox}
 
-![Patch Attention of a MIL applied to Colonial Korean Printshop](../img/patchatt.jpeg){#fig-patchatt .lightbox}
-
-
-![TSNE Projection of High attention patches.](../img/proj.jpeg){#fig-patchatt .lightbox}
+![Projection of the image patches the model paid most attention to](../img/proj.jpeg){.lightbox}
 :::
 
-## 2. Colonial Korean Advertisements
+### Colonial Korean advertisements
 
-The advertising space in Colonial Korea was diverse. With a growing commercial culture in the colonial metropole, both Japanese and Korean companies actively advertised in newspapers, magazines and other print media. In this study Aron uses Vision Language Models (VLMs) to extract and tag information from these historical advertisements. VLMs represent a significant advance in computer vision, as they can process both visual and textual elements simultaneously, making them particularly well-suited for analyzing advertisements that combine imagery with multilingual text in Korean, Japanese, and mixed scripts.
-
-By leveraging large language models like Qwen-2.5, this research automates the extraction of key metadata such as product types, company names, locations, and visual elements. This computational approach allows us to systematically analyze large collections of colonial-era advertisements, revealing patterns in marketing strategies, visual design, and the use of language across different periods and contexts.
+Japanese and Korean companies advertised widely in colonial-era newspapers and magazines, often combining illustrations with text in Korean, Japanese or mixed script. Vision-language models extract structured information from these advertisements, such as the product, company, location, language and visual elements. This makes it possible to compare marketing strategies, visual design and language use across periods.
 
 ::: {layout-ncol=2}
-
-![LLM Driven metadata Annotation of Colonial Korean Advertisements. Generated with Qwen2.5 7B](../img/ad.jpeg){width=40%}
+![A colonial Korean advertisement annotated with a vision-language model (Qwen2.5)](../img/ad.jpeg){.lightbox width=70%}
 
 ```json
 {
@@ -44,12 +47,22 @@ By leveraging large language models like Qwen-2.5, this research automates the e
   "location": "京城府宽𤏩洞五一番地",
   "language": "Korean (mixed)",
   "visual_elements": {
-    "illustration": "Man wearing shoes, 
-     pointing at product illustration",
+    "illustration": "Man wearing shoes, pointing at product illustration",
     "text": "Advertisement text in Korean"
   }
 }
-
 ```
 :::
 
+### Images in social media
+
+In our work on the Sahel, computer vision is used to explore images shared online, as part of our [computational ethnography](computational-ethnography.qmd) research.
+
+## Thesis projects
+
+Interested in writing a BA or MA thesis on computer vision in the Humanities? We welcome students who want to work with historical images, visual culture or social media images. [Contact us](../contact.qmd) to discuss possible topics.
+
+## People
+
+- [Aron van de Pol](../people/staff/aron_vandepol.qmd)
+- [Jelena Prokic](../people/staff/jelena_prokic.qmd)

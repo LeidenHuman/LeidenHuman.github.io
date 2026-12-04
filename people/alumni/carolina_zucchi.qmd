@@ -6,7 +6,7 @@ toc: false
 # resources: 
 #   - "cv.pdf"
 started: "Winter 2023"
-ended: "Current"
+ended: "Winter 2024"
 about:
   id: person-profile
   template: jolla
@@ -23,4 +23,4 @@ about:
 :::{#person-profile}
 :::
 
-Carolina Zucchi is an external PhD Researcher at the Centre for Digital Humanities (LUCDH) and Centre for Linguistics (LUCL)
+Carolina Zucchi was an external PhD Researcher at the Centre for Digital Humanities (LUCDH) and Centre for Linguistics (LUCL)

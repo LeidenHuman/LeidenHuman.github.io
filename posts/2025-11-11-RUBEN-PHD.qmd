@@ -1,0 +1,13 @@
+---
+title: "Ruben Ros successfully defended his PhD"
+description: ""
+author: Admin
+date: 2025-11-11
+categories:
+  - News
+  - PhD
+---
+
+On 11 November 2025, [Ruben Ros](../people/alumni/ruben_ros.qmd) successfully defended his PhD dissertation on technocratic reasoning in Dutch parliamentary debate. Congratulations, Ruben!
+
+Ruben's research focuses on the history of twentieth-century Dutch political thought and culture. In his dissertation, he studied technocratic reasoning in Dutch parliamentary debate, using computational text analysis to trace how expertise was used in political language.

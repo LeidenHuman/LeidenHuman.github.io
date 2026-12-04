@@ -1,0 +1,46 @@
+---
+title: "Projects"
+pagetitle: "Projects | Leiden HumAN"
+toc: false
+---
+
+## Current projects
+
+::: {.hl-project-list}
+
+### Digital Warfare in the Sahel: Popular Networks of War and Cultural Violence
+
+How social media networks contribute to the spread of violence in the Sahel. The project combines historical-ethnographic research with natural language processing and social network analysis, with themes including nomadism, conflict and ethnicity, and religion, mobility and womanhood. Funded by the Dutch Research Council (NWO).
+
+[Project website](https://nomadesahel.org)
+
+### Distant Viewing Colonial Korea
+
+Computer vision and vision-language models applied to books, print shops and advertisements from colonial Korea (1910–1945), to study the rise of modern Korean print culture at scale.
+
+
+:::
+
+## Past projects
+
+::: {.hl-project-list}
+
+### Tonal Dialectometry
+
+New methods for measuring dialect differences in tone, applied to more than 100 Yue and Pinghua dialects in Southern China, alongside automatic detection of features that distinguish dialect areas.
+
+### Technocratic Reasoning in Dutch Parliamentary Debate
+
+A PhD project on the history of twentieth-century Dutch political thought and culture. Using computational text analysis of parliamentary debates, it traced how expertise and technocratic reasoning were used in political language. [Ruben Ros](people/alumni/ruben_ros.qmd), PhD 2020–2025.
+
+### MacBERTh
+
+The first language models pre-trained on historical text, built to study how meanings and concepts are expressed in historical sources. MacBERTh is a BERT model trained on English from 1450 to 1950, which makes it better suited to historical texts than models trained on present-day English. The model is freely available and widely used. Led by Lauren Fonteyn, with Enrique Manjavacas, and funded by a Digital Infrastructure grant.
+
+[Project website](https://macberth.netlify.app/) · [Model on Hugging Face](https://huggingface.co/emanjavacas/MacBERTh)
+
+### Political Social Networks in Indonesia (PoliSoNI)
+
+A large, freely accessible database of the profiles (CVs) of candidates in the 2024 Indonesian general elections, in which about 300,000 candidates ran for more than 20,000 seats. The project combined expertise in the political economy of Indonesia with web scraping, social network analysis and machine learning. With Jelena Prokic, Rizal Shidiq (Leiden Institute for Area Studies) and [Justin Yeung](people/staff/justin_yeung.qmd).
+
+:::

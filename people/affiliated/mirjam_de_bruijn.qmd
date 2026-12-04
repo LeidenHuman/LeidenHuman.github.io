@@ -1,0 +1,24 @@
+---
+title: "Mirjam de Bruijn"
+sortby: "1"
+subtitle: "Professor Contemporary History and Anthropology of Africa"
+image: ../../img/MdB.jpg
+started: "Summer 2024"
+toc: false
+# resources: 
+#   - "cv.pdf"
+about:
+  id: person-profile
+  template: jolla
+  links:
+    - icon: link
+      text: website
+      href: https://www.universiteitleiden.nl/en/staffmembers/mirjam-de-bruijn#tab-1
+---
+
+:::{#person-profile}
+:::
+
+## Biography
+Mirjam de Bruijn is an anthropologist whose work has a clearly interdisciplinary character with a preference for contemporary history and cultural studies.
+

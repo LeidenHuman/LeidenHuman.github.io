@@ -1,7 +1,7 @@
 ---
 title: "Matthew Sung"
 sortby: "2"
-subtitle: "PhD Student"
+subtitle: "Postdoc"
 image: ../../img/m_sung00004-2.png
 toc: false
 # resources: 
@@ -19,40 +19,25 @@ about:
       text: website
       href: https://sites.google.com/view/matthew-sung-dialectologist/home
 ---
-
-```{=html}
-<nav aria-label="breadcrumb">
-  <ol class="breadcrumb">
-    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
-    <li class="breadcrumb-item"><a href="../../people.html">People</a></li>
-    <li class="breadcrumb-item active">Graduate Students</li>
-    <li class="breadcrumb-item active" aria-current="page">{{< meta title >}}</li>
-  </ol>
-</nav>
-```
-
+ 
 :::{#person-profile}
 :::
-
-My PhD project involves using computational methods and cartographic techniques to explore, visualise and analyse dialectal variation.
-
-The primary focus of my project is to develop a tone distance metric which allows dialectologists to calculate dialect distances on the tonal level. In addition, I will address dialectological questions such as "do dialect boundaries exist?" and "what are transition dialects like?" for both tonal and segmental levels, using Yue as my case study. To address these questions, I look at 100+ dialects, and the findings are aimed to be non-language-specific, while the methods are aimed to be applicable cross-linguistically.
-
-## PhD Project
-My PhD project involves using computational methods and cartographic techniques to explore, visualise and analyse dialectal variation.
-
-There are two main components in my project: 1) developing a tonal distance metric, investigate how tones vary geographically and how they differ from segments, and 2) developing a method which automatically detects dialect features which are exclusive to specific dialect areas.
-
-In addition, I will address classical dialectological questions using Yue as my case study. Do we find similar patterns in dialectal variation of Yue like we do in Europe? I will also revisit the classification of Yue dialects, including the internal classification within Yue, and the Yue-Pinghua dichotomy. Are Yue and Pinghua two separate Sinitic branches? Is the current classification of Yue justified under data-driven, aggregate dialectology?
-
-
-
+ 
+Matthew Sung is a postdoctoral researcher in dialectometry. He uses computational methods and cartographic techniques to explore, visualise and analyse dialectal variation.
+ 
+## PhD research
+ 
+Matthew's PhD research had two main components. The first was the development of a tonal distance metric, which allows dialectologists to calculate dialect distances at the tonal level and to investigate how tones vary geographically and how this differs from segmental variation. The second was a method that automatically detects dialect features that are exclusive to specific dialect areas.
+ 
+Using Yue as a case study, with data from more than 100 dialects, he also addressed classic questions in dialectology: Do dialect boundaries exist? What are transition dialects like? Does dialectal variation in Yue show patterns similar to those found in Europe? He revisited the classification of Yue dialects, including the internal classification of Yue and the Yue–Pinghua dichotomy, asking whether Yue and Pinghua are two separate Sinitic branches and whether the current classification holds up under data-driven, aggregate dialectology. The findings are intended to be relevant beyond a single language, and the methods to be applicable across languages.
+ 
 ## Fields of interest
-- General Dialectology;
-- Dialectometry;
-- Computational Dialectology;
-- Linguistic Mapping (QGIS);
-- Dialect Classification;
+ 
+- General dialectology
+- Dialectometry
+- Computational dialectology
+- Linguistic mapping (QGIS)
+- Dialect classification
 - Yue (粵語) dialectology
 - Segmental and tonal variation
-
+ 

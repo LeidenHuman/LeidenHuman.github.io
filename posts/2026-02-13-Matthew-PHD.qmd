@@ -1,0 +1,14 @@
+---
+title: "Matthew Sung successfully defends his PhD"
+author: Admin
+date: 2026-02-13
+categories:
+  - News
+  - PhD
+---
+
+On 13 February 2026, [Matthew Sung](../people/staff/matthew_sung.qmd) successfully defended his PhD dissertation on tonal and segmental dialect variation in Yue. Congratulations, Matthew!
+
+Matthew's dissertation used computational methods and cartographic techniques to explore, visualise and analyse dialect variation, with Yue (Cantonese) as its case study. He developed a tonal distance metric that allows dialectologists to measure dialect differences at the level of tone, a dimension that had received very little attention in quantitative dialectology. Working with data from more than 100 Yue and Pinghua dialects, he compared tonal and segmental variation, developed a method for automatically detecting the features that characterise dialect areas, and revisited long-standing questions about the classification of Yue.
+
+We are very happy that Matthew is continuing his work at Leiden HumAN as a postdoctoral researcher.

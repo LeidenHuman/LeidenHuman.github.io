@@ -1,43 +1,105 @@
 ---
 pagetitle: "Leiden HumAN"
 title: ""
-# page-layout: full
+page-layout: full
 toc: false
-# TODO fix publications
 listing:
-  - id: latest-pub
+  - id: latest
     contents:
-      - "./publications/*/*.qmd"
-      - "./posts/*/*.qmd"
-    type: grid
-    image-height: 100px
-    grid-columns: 3
-    fields: [image, title, subtitle]
-    grid-item-align: center
-    sort: sortby
-    field-display-names: 
-      started: "Started"
-    feed:
-        items: 10
+      - "./posts/*.qmd"
+    type: default
+    fields: [date, title]
+    date-format: "D MMMM YYYY"
+    sort: "date desc"
+    max-items: 6
 ---
 
-::: lead
-Leiden Humanities AI and NLP group, Leiden HumAN, is a research group at Leiden University Faculty of Humanities working at the intersection of AI and the Humanities. We focus on development and application of NLP and deep learning methods in diverse areas of the Humanities, including Linguistics, History, East-Asian studies and Anthropology. Our goal is to bring together traditional and state-of-the-art computational methods and foster innovative research in the Humanities. At the same time our research objective is to increase the role of the Humanities in the development of Human AI.
+::: {.hl-hero .column-screen}
+::: {.hl-wrap}
+```{=html}
+<p class="hl-title" role="heading" aria-level="1">Computational methods for questions in the Humanities</p>
+```
 
-We strongly advocate for a mixed-methods approach that combines the strengths of both quantitative computational techniques and qualitative humanistic research. By combining statistical modeling, machine learning, and close reading or interpretive analysis, we aim to address complex research questions with greater depth and context-aware manner. This integrative methodology not only enhances the analytical depth of Humanities research but also ensures that AI systems are developed with cultural sensitivity, historical awareness, and human-centered values.
+::: {.hl-lead}
+Leiden HumAN is a computational humanities research group at Leiden University's Faculty of Humanities. We use digital methods and AI, from natural language processing to computer vision, to explore questions in Linguistics, Ethnography, History, and Area Studies. Our research combines deep expertise in the Humanities with computational approaches.
 :::
 
-::: {.start-icons layout-ncol="4"}
-[{{< iconify material-symbols:graph-3 width=80px >}} **Dialectometry**](your-quarto-page-url)
-
-[{{< iconify tabler:camera-ai width=80px >}} **Computer Vision**](./areas/cv.qmd)
-
-[{{< iconify hugeicons:ai-brain-02 width=80px >}} **Natural Language Processing**](your-quarto-page-url)
-
-[{{< iconify mdi:repost width=80px >}} **Computational Social Sciences**](your-quarto-page-url)
+::: {.hl-actions}
+[Our projects](projects.qmd){.btn .hl-btn-solid}
+[Meet the team](people.qmd){.btn .hl-btn-ghost}
+:::
+:::
 :::
 
-### Latest
+::: {.hl-section .column-screen}
+::: {.hl-wrap}
+## Research areas
 
-::: {latest-pub}
+::: {.hl-areas}
+::: {.hl-area .area-dialect}
+::: {.hl-tile}
+![](img/dialects.jpg){fig-alt="Dialect typicality map of West Flemish "}
+:::
+
+### [Dialectometry](areas/dialectometry.qmd)
+
+Measuring how dialects differ and change, including tone in lesser-studied languages such as Yue.
+:::
+
+::: {.hl-area .area-ethno}
+::: {.hl-tile .hl-tile-pattern}
+![](img/sahel.jpg){fig-alt="Sahel"}
+:::
+
+### [Computational Ethnography](areas/computational-ethnography.qmd)
+
+Ethnographic and computational methods in constant conversation, to study social media, networks and communities.
+:::
+
+::: {.hl-area .area-nlp}
+::: {.hl-tile}
+![](img/network.png){fig-alt="Network visualisation"}
+:::
+
+### [Natural Language Processing](areas/nlp.qmd)
+
+Language models and text analysis for historical, multilingual and low-resource sources.
+:::
+
+::: {.hl-area .area-cv}
+::: {.hl-tile}
+![](img/tile-cv.jpg){fig-alt="Detail of a colonial Korean newspaper advertisement for shoes"}
+:::
+
+### [Computer Vision](areas/cv.qmd)
+
+Distant viewing of historical images, from colonial Korean print shops to advertisements.
+:::
+:::
+:::
+:::
+
+::: {.hl-band .column-screen}
+::: {.hl-wrap .hl-approach}
+## Our approach
+
+::: {.hl-approach-text}
+We combine quantitative computational techniques with qualitative humanistic research. Statistical modelling and machine learning go hand in hand with close reading and interpretation, so that complex research questions can be answered with more depth and more attention to context.
+
+We find it essential that domain expertise guides every step, from choosing the sources and framing the question to interpreting what the models find. That way, the results stay grounded in historical, linguistic and cultural context.
+:::
+:::
+:::
+
+::: {.hl-section .column-screen}
+::: {.hl-wrap}
+## Latest
+
+::: {#latest}
+:::
+
+::: {.hl-more}
+[All news](news.qmd)
+:::
+:::
 :::

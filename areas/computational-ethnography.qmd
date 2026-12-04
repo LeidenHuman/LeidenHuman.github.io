@@ -1,0 +1,31 @@
+---
+title: Computational Ethnography
+toc: false
+---
+ 
+## What is computational ethnography?
+ 
+Ethnography studies people and communities from the inside: through fieldwork, long-term engagement, conversations and close observation of everyday life. Computational methods, such as natural language processing, network analysis and computer vision, make it possible to study very large amounts of data, for example millions of social media posts or the networks through which information spreads.
+ 
+Computational ethnography brings these two traditions together. Today much of social life, conflict and community building happens online as well as offline, and neither approach alone can capture it. Ethnography gives depth, context and meaning, but cannot follow all the conversations happening across platforms. Computational methods give scale, but on their own they easily miss what the data means to the people who produce it.
+ 
+## Our approach
+ 
+We pioneer an approach in which ethnographic and computational methods are in constant conversation. Rather than using one to support the other, or running them side by side, each method continuously informs and questions the other throughout the research.
+ 
+This back-and-forth makes computational analysis more grounded and ethnographic research more able to see the bigger picture.
+ 
+## Our research
+ 
+Our work in computational ethnography currently focuses on the Sahel, where we study how social media and digital networks are entangled with conflict, mobility and community. In the project *Digital Warfare in the Sahel: Popular Networks of War and Cultural Violence*, ethnographic research on nomadism, ethnicity, religion and womanhood is combined with natural language processing, social network analysis and the analysis of images shared online. More information is available on the [project website](https://nomadesahel.org).
+ 
+## Thesis projects
+ 
+Interested in writing a BA or MA thesis in computational ethnography? We welcome students from anthropology, area studies, history, linguistics and related fields who want to combine qualitative research with digital methods. [Contact us](../contact.qmd) to discuss possible topics.
+ 
+## People
+ 
+- [Jelena Prokic](../people/staff/jelena_prokic.qmd)
+- [Luca Bruls](../people/staff/luca_bruls.qmd)
+- [Bruno Allahissem](../people/staff/bruno_allahissem.qmd)
+ 

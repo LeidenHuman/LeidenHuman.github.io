@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - img/placeholder.svg
+    - img/ul-humanities-white.svg
 
 execute:
     freeze: auto
@@ -10,19 +13,28 @@ website:
   navbar:
     background: primary
     logo: "./img/logo.png"
+    left:
+      - text: "Universiteit Leiden, Faculty of Humanities"
+        href: https://www.universiteitleiden.nl/en/humanities
 
     right:
       - href: news.qmd
         text: News
       - href: people.qmd
         text: People
-      - href: publications.qmd
-        text: Publications
+      - href: projects.qmd
+        text: Projects
       # - href: opportunities.qmd
       #   text: Opportunities
       - href: contact.qmd
         text: Contact
-  page-footer: "Copyright 2025 &copy; Leiden HumAN"
+  page-footer:
+    left: "&copy; 2025 Leiden HumAN, Faculty of Humanities, Leiden University"
+    right:
+      - text: "Contact"
+        href: contact.qmd
+      - icon: github
+        href: https://github.com/LeidenHuman/LeidenHuman.github.io
   # site-url:
   repo-url: https://github.com/LeidenHuman/LeidenHuman.github.io
 
@@ -32,11 +44,6 @@ format:
       light: ./styles.scss
     code-copy: true
     code-overflow: wrap
-    navbar:
-      background: light
-      search: true  # if you want search
-      collapse-below: lg
-      padding: 1rem
     toc: true
 bibliography: ./references.bib
 csl: ./chic.csl

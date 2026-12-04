@@ -1,14 +1,14 @@
 ---
 title: "Jiahui Liang"
 sortby: "2"
-subtitle: "PhD Student"
+subtitle: "Former PhD Student"
 image: ../../img/Photo_Jiahui.png
 toc: false
 # resources: 
 #   - "cv.pdf"
-started: "Winter 2020
+started: "September 2022
 "
-ended: "Current"
+ended: "February 2026"
 about:
   id: person-profile
   template: jolla
@@ -24,4 +24,4 @@ about:
 :::{#person-profile}
 :::
 
-Jiahui Liang is a PhD candidate at the Leiden Centre for Linguistics.
+Jiahui Liang was a PhD candidate at the Leiden Centre for Linguistics.

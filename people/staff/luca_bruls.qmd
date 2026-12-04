@@ -22,4 +22,4 @@ about:
 :::{#person-profile}
 :::
 
-Luca Bruls is a PhD Researcher at the Centre for Digital Humanities (LUCDH) and the Leiden Institute for History, working on the project Digital warfare in the Sahel: popular networks of war and Cultural Violence.
+Luca Bruls is a PhD researcher at the Leiden Institute for History and the Leiden University Centre for Digital Humanities (LUCDH). She works on the project *Digital Warfare in the Sahel: Popular Networks of War and Cultural Violence*, focusing on religion, mobility and womanhood.

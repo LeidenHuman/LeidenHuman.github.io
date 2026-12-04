@@ -1,21 +1,21 @@
 ---
-pagetitle: "Publications"
+title: "Publications"
+pagetitle: "Publications | Leiden HumAN"
 toc: false
 listing:
   - id: articles
     contents: "publications/*/**.qmd"
-    categories: true
+    type: default
+    fields: [date, title, author, description]
+    date-format: "YYYY"
+    max-description-length: 220
+    categories: false
     sort:
       - "date desc"
       - "title"
-    sort-ui: ["title", "author", "container-title", "date"]
-    filter-ui: ["title", "author", "container-title", "date"]
-    page-size: 10
-    field-display-names: 
-      title: "Title"
-      author: "Author"
-      container-title: "Publication"
-      date: "Year"
+    filter-ui: true
+    sort-ui: false
+    page-size: 15
 ---
 
 :::{#articles}

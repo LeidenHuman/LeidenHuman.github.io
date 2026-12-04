@@ -1,6 +1,6 @@
 ---
 title: "Chris Handy"
-sortby: "1"
+sortby: "9"
 subtitle: "Software Developer"
 image: https://www.universiteitleiden.nl/binaries/content/gallery/ul2/portraits/humanities/c/2024/c.-christopher-handy-240119.jpg/c.-christopher-handy-240119.jpg/d200x250
 started: "Summer 2024"

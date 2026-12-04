@@ -1,111 +1,645 @@
 /*-- scss:defaults --*/
-// Import fonts
-@import url('https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&family=Inclusive+Sans:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400..800&family=Inclusive+Sans:ital@0;1&display=swap');
 
-// Light theme colors
-$text: #0c0e13;
-$background: #fbfbfd;
-$primary: #06123b;
-$secondary: #9faedf;
-$accent: #6a84d9;
+// Palette
+$ink: #06123b;        // Leiden HumAN navy (navbar, hero, headings)
+$paper: #fbfbfd;      // page background
+$text: #1a1f2e;       // body text
+$muted: #5a6275;      // secondary text
+$rule: #dde2ee;       // borders and dividers
+$periwinkle: #9faedf; // accents on navy
+$link: #3552b8;       // links on light backgrounds
 
-$body-bg: $background;
+// Research area colours (muted, earthy; all pass 4.5:1 on white)
+$c-dialect: #0f7c8c;  // teal
+$c-ethno: #a2620f;    // ochre
+$c-nlp: #7a3f8f;      // plum
+$c-cv: #3d7a3a;       // green
 
-// Core styles for light theme
-body , p {
-  color: $text;
-  font-family: "Inclusive Sans", sans-serif;
-  line-height: 1.8;
-  font-weight: 400;
-  font-size: 0.85em !important;
+// Bootstrap / Quarto variables
+$primary: $ink;
+$secondary: $periwinkle;
+$body-bg: $paper;
+$body-color: $text;
+$link-color: $link;
+$link-decoration: none;
+$link-hover-decoration: underline;
+$navbar-bg: $ink;
+$navbar-fg: #ffffff;
+$navbar-hl: $periwinkle;
+$footer-bg: $ink;
+$footer-fg: #c9d1ec;
+
+$font-family-sans-serif: "Inclusive Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-family: "Funnel Display", system-ui, sans-serif;
+$headings-font-weight: 700;
+$headings-color: $ink;
+$font-size-root: 17px;
+$line-height-base: 1.65;
+$border-radius: 6px;
+
+/*-- scss:rules --*/
+
+// ---------- Base ----------
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
+main p,
+main li {
+  max-width: 72ch;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+a {
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 2px solid $link;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+// ---------- Navbar ----------
 .navbar {
-  background-color: $primary;
-  color: $background;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
 
   .navbar-logo {
-    max-height: 35px;
-   
-    color: $background;
+    max-height: 38px;
   }
 
-  .nav-link {
-    color: $background;
+  // Universiteit Leiden (Humanities) logo next to the group logo.
+  // The SVG already contains the house-style clear space around the seal.
+  .navbar-nav:not(.ms-auto) .nav-link {
+    display: block;
+    // The file's built-in margin (1/3 of the seal height) is the required
+    // clear space, so the seal shows at ~43px inside a 72px box.
+    width: 130px;   // 189:105 aspect ratio
+    height: 72px;
+    margin: -0.6rem 0 -0.6rem 0.75rem;
+    padding: 0 !important;
+    background: url("/img/ul-humanities-white.svg") left center / contain no-repeat;
+    border-left: 1px solid rgba(#ffffff, 0.3);
+    box-shadow: none;
+    overflow: hidden;
+    white-space: nowrap;
+    text-indent: 110%;   // keep the text for screen readers, show the logo
 
-    &:hover {
-      color: $secondary;
+    @media (max-width: 991.98px) {
+      margin: 0.5rem 0 0.25rem;
+      border-left: none;
+      height: 64px;
+      width: 115px;
     }
   }
+
 }
 
-// Typography
-h1, h2, h3, h4, h5, h6 {
-  color: $text;
-  font-family: "Funnel Display", sans-serif;
-  font-weight: 700;
-}
+// ---------- Footer ----------
+.nav-footer {
+  border-top: none;
+  padding: 1.75rem 0;
+  font-size: 0.85rem;
+  color: $footer-fg;
 
-// Links
-a {
-  color: $primary;
-  text-decoration: none;
-
-  &:hover {
-    color: $accent;
-  }
-}
-
-// Buttons
-.btn-primary {
-  background-color: $primary;
-  color: $background;
-
-  &:hover {
-    background-color: $accent;
-  }
-}
-
-
-/* Styling for .start-icons */
-.start-icons {
-  text-align: center;
-
-  /* Styling each layout cell */
-  .quarto-layout-cell {
-    display: flex;
-    flex-direction: column; /* Stack icon and text vertically */
-    align-items: center;   /* Center align both icon and text */
-    justify-content: center; /* Center content within the cell */
-    flex-basis: 25%;       /* Ensure consistent width for each cell */
-  }
-
-  /* Styling for the links */
   a {
-    text-decoration: none; /* Remove underline from links */
-    color: $secondary;        /* Inherit color for better theme flexibility */
-    display: inline-flex;
-    flex-direction: column;
-    align-items: center;
-
-    &:hover {
-      color: $accent; /* Optional: Change color on hover */
-    }
-
-    /* Styling for the icon */
-    iconify-icon {
-      display: block;      /* Ensure the icon is treated as a block */
-      margin-bottom: 8px;  /* Add space between icon and text */
-      width: 100px;        /* Consistent icon size */
-      height: auto;        /* Maintain aspect ratio */
-    }
-
-    /* Styling for the text */
-    strong {
-      font-size: 1rem;     /* Adjust text size if needed */
-      font-weight: bold;
-    }
+    color: #ffffff;
   }
 }
 
+// ---------- Homepage ----------
+// Let the hero sit flush under the navbar
+main.content:has(> .hl-hero) {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
 
+  > #title-block-header { display: none; }
+}
+
+.hl-wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.hl-hero {
+  position: relative;
+  overflow: hidden;
+  background-color: #eef1f9;
+  color: $text;
+  padding: 2.25rem 0 2rem;
+  margin-top: 0;
+  border-bottom: 1px solid $rule;
+
+  // Scatter of "survey points" in the four research-area colours, like a dialect map
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(circle at 30% 30%, $c-dialect 2.4px, transparent 3px),
+      radial-gradient(circle at 70% 60%, $c-ethno 2.4px, transparent 3px),
+      radial-gradient(circle at 45% 85%, $c-nlp 2.4px, transparent 3px),
+      radial-gradient(circle at 85% 20%, $c-cv 2.4px, transparent 3px);
+    background-size: 37px 41px, 53px 47px, 61px 59px, 43px 67px;
+    opacity: 0.5;
+    -webkit-mask-image: radial-gradient(ellipse 50% 90% at 95% 40%, #000 0%, transparent 70%);
+    mask-image: radial-gradient(ellipse 50% 90% at 95% 40%, #000 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hl-wrap {
+    position: relative;
+  }
+
+  .hl-title {
+    font-family: $headings-font-family;
+    color: $ink;
+    font-size: clamp(1.6rem, 3vw, 2.15rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin: 0 0 0.75rem;
+    border: none;
+  }
+
+  .hl-lead p {
+    margin-bottom: 0;
+    font-size: 1.02rem;
+    line-height: 1.6;
+    max-width: 68ch;
+    color: #2b3245;
+  }
+}
+
+.hl-actions {
+  margin-top: 1.25rem;
+
+  p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin: 0;
+  }
+
+  .btn {
+    border-radius: 999px;
+    padding: 0.4rem 1.1rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .hl-btn-solid {
+    background: $ink;
+    border: 1px solid $ink;
+    color: #ffffff;
+
+    &:hover { background: $link; border-color: $link; color: #ffffff; }
+  }
+
+  .hl-btn-ghost {
+    background: transparent;
+    border: 1px solid rgba($ink, 0.35);
+    color: $ink;
+
+    &:hover { border-color: $ink; background: rgba($ink, 0.05); color: $ink; }
+  }
+}
+
+.hl-section {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.hl-section h2,
+.hl-approach h2 {
+  font-size: 1.75rem;
+  margin: 0 0 2rem;
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+// Research areas: one card per area, each with its own colour and picture
+.hl-areas {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+
+  @media (max-width: 991.98px) { grid-template-columns: repeat(2, 1fr); }
+  @media (max-width: 575.98px) { grid-template-columns: 1fr; }
+}
+
+.hl-area {
+  --area: #{$ink};
+  background: #ffffff;
+  border-radius: $border-radius;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px $rule;
+
+  &.area-dialect { --area: #{$c-dialect}; }
+  &.area-ethno   { --area: #{$c-ethno}; }
+  &.area-nlp     { --area: #{$c-nlp}; }
+  &.area-cv      { --area: #{$c-cv}; }
+
+  .hl-tile {
+    display: block;
+    height: 130px;
+    margin: 0;
+    overflow: hidden;
+    border-bottom: 4px solid var(--area);
+    background-color: var(--area);
+
+    p, figure, .quarto-figure { margin: 0; height: 100%; }
+
+    img {
+      display: block;
+      width: 100%;
+      height: 130px;
+      object-fit: cover;
+      margin: 0;
+    }
+  }
+
+  // Placeholder patterns until there are photos for these areas
+  &.area-ethno .hl-tile-pattern {
+    background:
+      radial-gradient(circle, rgba(#ffffff, 0.55) 2px, transparent 2.6px) 0 0 / 18px 18px,
+      radial-gradient(circle, rgba(#ffffff, 0.3) 5px, transparent 5.6px) 9px 9px / 36px 36px,
+      var(--area);
+  }
+
+  &.area-nlp .hl-tile-pattern {
+    background:
+      repeating-linear-gradient(180deg, transparent 0 14px, rgba(#ffffff, 0.35) 14px 18px) 18px 22px / 70% 100% no-repeat,
+      var(--area);
+  }
+
+  h3 {
+    font-size: 1.15rem;
+    margin: 1rem 1.1rem 0.5rem;
+
+    a { color: var(--area); font-weight: inherit; }
+    a:hover { color: $ink; }
+  }
+
+  section > p {
+    color: $muted;
+    font-size: 0.95rem;
+    margin: 0 1.1rem 1.2rem;
+  }
+}
+
+// Approach band
+.hl-band {
+  background: #eef1f9;
+  border-top: 1px solid $rule;
+  border-bottom: 1px solid $rule;
+}
+
+.hl-approach {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+  padding-top: 3.5rem;
+  padding-bottom: 3.5rem;
+
+  @media (max-width: 767.98px) { grid-template-columns: 1fr; gap: 0; }
+
+  .hl-approach-text p {
+    font-size: 1.05rem;
+  }
+}
+
+.hl-more {
+  margin-top: 1.5rem;
+
+  p, a {
+    font-family: $font-family-sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+}
+
+// ---------- Listing cards (homepage, news, people) ----------
+.quarto-grid-item.card {
+  border: 1px solid $rule;
+  border-radius: $border-radius;
+  background: #ffffff;
+  overflow: hidden;
+  transition: border-color 0.15s ease;
+
+  &:hover {
+    border-color: $periwinkle;
+  }
+
+  .card-img-top {
+    background: #eef1f9;
+  }
+
+  .card-img-top img,
+  img.thumbnail-image {
+    object-fit: cover;
+    width: 100%;
+  }
+
+  .card-title {
+    font-family: $headings-font-family;
+    font-weight: 600;
+    font-size: 1.05rem;
+    line-height: 1.3;
+    color: $ink;
+  }
+
+  .card-subtitle,
+  .listing-date,
+  .card-text {
+    color: $muted;
+    font-size: 0.85rem;
+  }
+
+  .listing-date,
+  .listing-categories .listing-category {
+    text-transform: none;
+    letter-spacing: 0;
+  }
+
+  .listing-categories .listing-category {
+    border-color: $rule;
+    color: $muted;
+    font-size: 0.7rem;
+  }
+}
+
+#latest .quarto-grid-item.card {
+  text-align: left !important;
+
+  .card-body {
+    align-items: flex-start !important;
+  }
+}
+
+// ---------- Listings: news ----------
+.quarto-listing-default .quarto-post {
+  border-bottom: 1px solid $rule;
+  padding-bottom: 1.5rem;
+
+  .listing-title { color: $ink; font-weight: 600; }
+}
+
+.listing-category,
+.quarto-listing-category .category {
+  text-transform: none !important;
+}
+
+.quarto-listing-category .category {
+  border-radius: 999px;
+}
+
+// ---------- Profile pages ----------
+.quarto-about-jolla {
+  .about-entity p,
+  .about-entity .about-subtitle {
+    max-width: none;
+  }
+
+  img.about-image {
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #ffffff;
+    box-shadow: 0 0 0 1px $rule;
+  }
+
+  .about-link {
+    border-radius: 999px !important;
+    border-color: $rule;
+    color: $link;
+
+    &:hover { border-color: $link; color: $link; }
+  }
+}
+
+// ---------- Page titles ----------
+#title-block-header .title {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  letter-spacing: -0.02em;
+}
+
+// ---------- Clean text-only lists (News, Publications) ----------
+.quarto-listing-default {
+  .quarto-post {
+    display: grid;
+    grid-template-columns: 8rem 1fr;
+    gap: 0 2rem;
+    padding: 1.6rem 0;
+    margin: 0;
+    border-bottom: 1px solid $rule;
+
+    @media (max-width: 575.98px) {
+      grid-template-columns: 1fr;
+    }
+
+    .thumbnail,
+    .listing-categories { display: none; }
+
+    .metadata {
+      order: -1;
+      padding-top: 0.25rem;
+
+      .listing-date {
+        color: $muted;
+        font-size: 0.85rem;
+        font-variant-numeric: tabular-nums;
+      }
+    }
+
+    .body {
+      max-width: 62ch;
+    }
+
+    h3.listing-title,
+    .listing-title {
+      font-family: $headings-font-family;
+      font-size: 1.25rem;
+      font-weight: 650;
+      line-height: 1.3;
+      margin: 0 0 0.5rem;
+      color: $ink;
+    }
+
+    .listing-title a {
+      color: $ink;
+      font-weight: inherit;
+      text-decoration: none;
+    }
+
+    .listing-title a:hover { color: $link; }
+
+    .listing-description a {
+      color: $text;
+      text-decoration: none;
+    }
+
+    .listing-author {
+      color: $muted;
+      font-size: 0.9rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .listing-description,
+    .delink {
+      color: $text;
+      font-size: 0.95rem;
+    }
+  }
+
+  .quarto-post:first-child { padding-top: 0.5rem; }
+}
+
+.quarto-listing-filter input {
+  border-color: $rule;
+}
+
+
+// ---------- People page: round photos, name and role ----------
+.hl-people .quarto-grid-item.card {
+  border: none;
+  background: transparent;
+  text-align: center;
+  align-items: center;
+
+  &:hover { border: none; }
+
+  .card-img-top {
+    flex-shrink: 0;
+    width: 160px;
+    height: 160px;
+    margin: 0 auto 0.9rem;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #eef1f9;
+    box-shadow: 0 0 0 1px $rule;
+  }
+
+  .card-img-top img,
+  img.thumbnail-image {
+    width: 160px;
+    height: 160px !important;
+    object-fit: cover;
+    object-position: center 25%;
+  }
+
+  .card-body {
+    flex-grow: 0;
+    padding: 0 !important;
+    align-items: center !important;
+  }
+
+  .card-title { margin-top: 0; }
+
+  .card-title {
+    font-size: 1.1rem;
+    margin-bottom: 0.15rem;
+  }
+
+  a:hover .card-title { color: $link; }
+
+  .card-subtitle {
+    color: $muted;
+    font-size: 0.9rem;
+  }
+}
+
+.hl-people .list.grid {
+  row-gap: 2.5rem;
+}
+
+main h2 {
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+  border-bottom: none;
+}
+
+// Alumni table
+#alumni table {
+  font-size: 0.95rem;
+
+  thead th {
+    color: $muted;
+    font-weight: 600;
+    border-bottom: 2px solid $ink;
+  }
+
+  td { border-color: $rule; }
+
+  a { color: $ink; font-weight: 600; }
+  a:hover { color: $link; }
+}
+
+// Two people per row on phones, with smaller photos
+@media (max-width: 767.98px) {
+  .hl-people .list.grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    column-gap: 1rem;
+    row-gap: 2rem;
+
+    > div { grid-column: auto !important; }
+  }
+
+  .hl-people .quarto-grid-item.card {
+    .card-img-top,
+    .card-img-top img,
+    img.thumbnail-image {
+      width: 120px;
+      height: 120px !important;
+    }
+
+    .card-title { font-size: 1rem; }
+    .card-subtitle { font-size: 0.85rem; }
+  }
+}
+
+// Homepage "Latest": compact text list (date + title)
+#latest .quarto-listing-default .quarto-post {
+  padding: 0.9rem 0;
+
+  .listing-title { font-size: 1.1rem; margin: 0; }
+  .metadata { padding-top: 0.15rem; }
+}
+
+
+// ---------- Projects list: no date column ----------
+.hl-projects .quarto-listing-default .quarto-post {
+  grid-template-columns: 1fr;
+
+  .metadata { display: none; }
+  .listing-subtitle {
+    color: $muted;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+  }
+}
+
+// ---------- Projects page: one plain list ----------
+.hl-project-list {
+  > section {
+    padding: 1.5rem 0 1rem;
+    border-top: 1px solid $rule;
+
+    &:first-child { border-top: none; padding-top: 0.25rem; }
+  }
+
+  h3 {
+    font-size: 1.3rem;
+    margin: 0 0 0.5rem;
+  }
+
+  p { margin-bottom: 0.6rem; }
+}

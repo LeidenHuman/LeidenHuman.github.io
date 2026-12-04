@@ -1,55 +1,32 @@
 ---
-title: nlp
-toc: true
-author: 
-    name: Aron van de Pol
-    url: "../people/staff/aron_vandepol.qmd"
-date: 11-19-2024
+title: Natural Language Processing
+toc: false
 ---
 
-# Computer Vision and The Humanities
+## What is NLP in the Humanities?
 
-Computer vision - the field that enables machines to "see" and interpret visual information - has transformed how we can analyze images at scale. While originally developed for tasks like facial recognition and autonomous vehicles, these technologies offer powerful new possibilities for humanities research through an approach called "distant viewing." At its core, distant viewing provides a theoretical framework for applying computer vision to computational analysis of digital images while accounting for how images uniquely convey meaning.[@arnold2023a]
+Natural language processing (NLP) is the field of AI that enables computers to work with human language: to search, classify, compare and summarise text, and to recognise patterns in how language is used. For the Humanities, NLP makes it possible to study collections of text far larger than any single researcher could read, from centuries of parliamentary debates to millions of social media messages.
 
-# Distantly viewing Colonial Korean Print shops & Advertisements.
+The aim is not to replace reading, but to extend it. NLP helps us see which themes, words and ways of speaking recur across a whole corpus, how they change over time and how they differ between groups. Close reading and interpretation then explain what those patterns mean.
 
-At our lab, [Aron](../people/staff/aron_vandepol.qmd) is working on the application of Computer Vision to documents dating to Colonial Korea (1910-1945). This research demonstrates how distant viewing can uncover patterns and meanings in historical visual materials through computational analysis. This project creates structured annotations of historical images, organizes them with contextual metadata, and explores patterns that reveal insights about colonial visual culture.
+## Our research
 
-## 1. Colonial Korean Print shops
+### Computational discourse analysis
 
-Using Multi-Instance Learning (MIL), a technique borrowed from the field of medical imagery [see @cai2024], Aron investigates interpretable features that characterize Colonial Korean print shops. Print shops were vital centers of cultural production and knowledge dissemination during the colonial period, serving as spaces where new forms of media, literature, and political discourse were physically produced and circulated. This computational approach allows us to identify and analyze recurring visual patterns, spatial arrangements, and distinctive characteristics that defined these crucial sites of colonial cultural production. The MIL technique is particularly valuable as an yet underexplored technique in the computation humanities. It allows for better understandable feature interpretation when compared to standard convolutional networks or vision transformers, making it especially suitable for humanities research where interpretation and context are crucial.
+Discourse analysis studies how language is used to frame events, build identities and legitimise actions. We combine it with NLP to analyse discourse at scale. In the project *Digital Warfare in the Sahel*, we use computational discourse analysis to study how conflict, ethnicity, religion and belonging are talked about in online communities in the Sahel. Computational results are interpreted together with ethnographic research, as part of our [computational ethnography](computational-ethnography.qmd) approach.
 
-::: {layout-ncol=2}
+### Political language and conceptual history
 
-![Patch Attention of a MIL applied to Colonial Korean Printshop](../img/patchatt.jpeg){#fig-patchatt .lightbox}
+In his PhD research, [Ruben Ros](../people/alumni/ruben_ros.qmd) used computational text analysis of Dutch parliamentary debates to study the history of twentieth-century Dutch political thought, tracing how expertise and technocratic reasoning were used in political language.
 
+### Language models for historical text
 
-![TSNE Projection of High attention patches.](../img/proj.jpeg){#fig-patchatt .lightbox}
-:::
+Language models trained on present-day language often struggle with historical sources. The MacBERTh project developed language models pre-trained on historical English (1450–1950), which make it possible to study how meanings and concepts are expressed in historical texts. See our [projects](../projects.qmd) for more.
 
-## 2. Colonial Korean Advertisements
+## Thesis projects
 
-The advertising space in Colonial Korea was diverse. With a growing commercial culture in the colonial metropole, both Japanese and Korean companies actively advertised in newspapers, magazines and other print media. In this study Aron uses Vision Language Models (VLMs) to extract and tag information from these historical advertisements. VLMs represent a significant advance in computer vision, as they can process both visual and textual elements simultaneously, making them particularly well-suited for analyzing advertisements that combine imagery with multilingual text in Korean, Japanese, and mixed scripts.
+Interested in writing a BA or MA thesis using NLP in the Humanities? We welcome students who want to work with historical texts, political language, social media or discourse analysis. [Contact us](../contact.qmd) to discuss possible topics.
 
-By leveraging large language models like Qwen-2.5, this research automates the extraction of key metadata such as product types, company names, locations, and visual elements. This computational approach allows us to systematically analyze large collections of colonial-era advertisements, revealing patterns in marketing strategies, visual design, and the use of language across different periods and contexts.
+## People
 
-::: {layout-ncol=2}
-
-![LLM Driven metadata Annotation of Colonial Korean Advertisements. Generated with Qwen2.5 7B](../img/ad.jpeg){width=40%}
-
-```json
-{
-  "product": "Shoes",
-  "company": "朴德裕洋靴店",
-  "location": "京城府宽𤏩洞五一番地",
-  "language": "Korean (mixed)",
-  "visual_elements": {
-    "illustration": "Man wearing shoes, 
-     pointing at product illustration",
-    "text": "Advertisement text in Korean"
-  }
-}
-
-```
-:::
-
+- [Jelena Prokic](../people/staff/jelena_prokic.qmd)

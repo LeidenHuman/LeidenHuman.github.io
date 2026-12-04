@@ -1,19 +1,13 @@
 ---
-pagetitle: "News"
+title: "News"
+pagetitle: "News | Leiden HumAN"
 toc: false
 listing:
-  # contents: "posts/**/index.qmd"
   contents: "posts/*.qmd"
   sort: "date desc"
   type: default
-  categories: true
+  fields: [date, title, description]
+  date-format: "D MMMM YYYY"
+  max-description-length: 220
+  categories: false
 ---
-
-```{=html}
-<nav aria-label="breadcrumb">
-  <ol class="breadcrumb">
-    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-    <li class="breadcrumb-item active" aria-current="page">News</li>
-  </ol>
-</nav>
-```

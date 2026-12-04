@@ -1,0 +1,17 @@
+---
+title: "Alexis Liao"
+sortby: "99"
+subtitle: "MA Student"
+image: ../../img/alexis.png
+started: "Winter 2026"
+toc: false
+about:
+  id: person-profile
+  template: jolla
+---
+
+:::{#person-profile}
+:::
+
+Alexis Liao is a master's student in Computational Linguistics.
+
