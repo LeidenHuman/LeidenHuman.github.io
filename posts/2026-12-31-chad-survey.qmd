@@ -1,0 +1,9 @@
+---
+title: "New survey of social media use in Chad"
+author: Admin
+date: 2026-12-31
+categories:
+  - News
+---
+
+Our team has published *A Survey of Social Media Usage in Chad*, available on [Zenodo](https://zenodo.org/records/25571208).
